@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>WER2WORK Website Preview</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Playfair+Display:wght@600;700;800&family=Source+Serif+4:ital,wght@0,400;0,500;1,400&family=Montserrat:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500&family=Source+Serif+4:ital,wght@0,400;0,500;1,400&family=Montserrat:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{--cream:#F4EFE3;--paper:#FBF8F1;--maroon:#4F1015;--maroon2:#6B1A21;--khaki:#D6CFA3;--ink:#2A1A1A;--muted:#5E4E48;--line:#E4DCCB}
 *{box-sizing:border-box}
@@ -481,6 +481,21 @@ h2.ds em{font-style:italic}
 .grid2c{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:18px}
 .bcard .pill2{margin-bottom:0!important}
 .bcard h3.ds{margin-top:96px!important}
+.plan90 .goal b{background:none!important;position:relative;z-index:0;padding:0 .08em;display:inline-block}
+.plan90 .goal b:after,.hero h1 span:after{content:"";position:absolute;z-index:-1;left:-.06em;right:-.06em;bottom:.04em;height:.42em;background:var(--hl);border-radius:.12em;transform:rotate(-1deg);opacity:.9}
+.plan90 .goal b:after,.hero h1 span:after{top:.12em!important;bottom:.02em!important;height:auto!important;left:-.08em!important;right:-.08em!important;border-radius:.14em!important;transform:rotate(-.6deg)!important}
+.ccard{background:#fff;color:var(--ink);border-radius:22px;padding:32px;display:flex;flex-direction:column;gap:14px;box-shadow:0 20px 50px rgba(30,26,24,.08)}
+.ccard h3{font-family:'Plus Jakarta Sans',sans-serif;font-size:26px;color:var(--ink)}
+.ccard p{margin:0;color:#4E4540!important}
+.ccard .btn{align-self:flex-start;margin:6px 0 8px}
+.cline{display:flex;flex-direction:column;gap:2px;padding-top:12px;border-top:1px solid var(--line)}
+.cline span{font-size:13px;color:var(--muted)}
+.cline b{font-weight:600;font-size:16px}
+.slog{padding-top:18px!important}
+.slog p{margin:0;font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:500;font-size:24px;line-height:1.35;color:var(--maroon)!important}
+.slog mark{background:none;color:inherit;position:relative;z-index:0;white-space:nowrap}
+.slog mark:after{content:"";position:absolute;z-index:-1;left:-.06em;right:-.06em;top:.18em;bottom:.02em;background:var(--hl);border-radius:.14em;transform:rotate(-.6deg);opacity:.9}
+.slog p{font-family:'Caveat',cursive!important;font-style:normal!important;font-weight:600!important;font-size:34px!important;line-height:1.2!important}
 </style>
 </head>
 <body>
@@ -817,8 +832,8 @@ h2.ds em{font-style:italic}
 <a class="btn" href="#contact" style="align-self:flex-start">Book a discovery call</a>
 </div>
 <div class="screen plan90">
-<div class="ph"><span class="pd">DAYS 1 TO 30</span><b>Settle in</b><p>Your EA learns how you work and takes over your inbox and diary.</p><i><em style="width:33%"></em></i></div>
-<div class="ph"><span class="pd">DAYS 31 TO 60</span><b>Take over</b><p>Travel, meetings, expenses and follow ups move off your plate.</p><i><em style="width:66%"></em></i></div>
+<div class="ph"><span class="pd">DAYS 1 TO 30</span><b>Settle in</b><p>We identify the top priorities to remove from your plate.</p><i><em style="width:33%"></em></i></div>
+<div class="ph"><span class="pd">DAYS 31 TO 60</span><b>Take over</b><p>Your EA takes over and looks for opportunities to streamline and automate.</p><i><em style="width:66%"></em></i></div>
 <div class="ph"><span class="pd">DAYS 61 TO 90</span><b>Run with it</b><p>Projects, research and smarter ways of working. We review progress with you.</p><i><em style="width:100%"></em></i></div>
 <div class="goal"><span>The goal</span><b>Up to 32 hours a week back</b></div>
 </div>
@@ -987,7 +1002,6 @@ h2.ds em{font-style:italic}
 <details><summary>Who employs the EA?<span aria-hidden="true">+</span></summary><p>We do. Payroll, tax, HR, equipment and subscriptions are all on us. You don't need to set up anything in South Africa.</p></details>
 <details><summary>How is pricing worked out?<span aria-hidden="true">+</span></summary><p>It depends on the level of EA and the scope of the role. You pay one all in monthly fee, and UK founders are billed in pounds. You get a tailored quote on your discovery call.</p></details>
 <details><summary>Is there a long contract?<span aria-hidden="true">+</span></summary><p>No. Our contracts are month to month.</p></details>
-<details><summary>How do you keep my data safe?<span aria-hidden="true">+</span></summary><p>[Your GDPR and POPIA approach, devices and access controls.]</p></details>
 <details><summary>What if it doesn't work out?<span aria-hidden="true">+</span></summary><p>We replace your EA at no extra cost.</p></details>
 </div>
 </section>
@@ -1046,19 +1060,13 @@ h2.ds em{font-style:italic}
 <p style="margin:0">A 45 minute call. Tell us about the work, the tools you use and your hours, and we'll show you what to hand over first.</p>
 <p style="margin:0;font-size:15px">admin@wer2work.com</p>
 </div>
-<form id="bookform" novalidate>
-<span class="label">Book your discovery call</span>
-<label for="fname">Your name</label>
-<input id="fname" type="text" autocomplete="name" required>
-<label for="role">What do you need help with?</label>
-<select id="role"><option>Administrative Assistant</option><option>Executive Assistant</option><option>Senior Executive Assistant</option><option>Not sure yet</option></select>
-<label for="loc">Where is your business based?</label>
-<select id="loc"><option>United Kingdom</option><option>United States</option><option>Canada</option></select>
-<label for="email">Work email</label>
-<input id="email" type="email" autocomplete="email" required>
-<p id="formmsg" role="status" style="margin:4px 0 0;font-size:14px;color:#A3262F" hidden></p>
-<button type="submit">Send</button>
-</form>
+<div class="ccard">
+<span class="label">Get in touch</span>
+<h3>Book your discovery call</h3>
+<p>Email us and we'll set up a 45 minute call at a time that suits you.</p>
+<a class="btn" href="mailto:admin@wer2work.com?subject=Discovery%20call">admin@wer2work.com</a>
+<div class="cline slog"><p>Saving you time so you can focus on <mark>business growth!</mark></p></div>
+</div>
 </div>
 </div>
 </section>
