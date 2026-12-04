@@ -479,6 +479,8 @@ h2.ds em{font-style:italic}
 .on i{width:8px;height:8px;border-radius:50%;background:#2E9E5B;box-shadow:0 0 0 3px rgba(46,158,91,.18)}
 #team[hidden]{display:none!important}
 .grid2c{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:18px}
+.bcard .pill2{margin-bottom:0!important}
+.bcard h3.ds{margin-top:96px!important}
 </style>
 </head>
 <body>
@@ -1028,7 +1030,7 @@ h2.ds em{font-style:italic}
 </div>
 <div class="card" style="margin-top:24px;background:var(--pink);border:0">
 <h3 style="font-size:22px">Ready to apply?</h3>
-<p style="color:#4E4540">Email your CV to <a href="mailto:admin@wer2work.com?subject=EA%20application">admin@wer2work.com</a> with "EA application" in the subject line. Tell us which level you're applying for: Administrative Assistant, Executive Assistant or Senior Executive Assistant.</p>
+<p style="color:#4E4540">Email your CV to <a href="mailto:recruit@wer2work.com?subject=EA%20application">recruit@wer2work.com</a> with "EA application" in the subject line. Tell us which level you're applying for: Administrative Assistant, Executive Assistant or Senior Executive Assistant.</p>
 </div>
 </div>
 </section>
@@ -1044,15 +1046,18 @@ h2.ds em{font-style:italic}
 <p style="margin:0">A 45 minute call. Tell us about the work, the tools you use and your hours, and we'll show you what to hand over first.</p>
 <p style="margin:0;font-size:15px">admin@wer2work.com</p>
 </div>
-<form onsubmit="return false">
-<span class="label">Step 1 of 3</span>
+<form id="bookform" novalidate>
+<span class="label">Book your discovery call</span>
+<label for="fname">Your name</label>
+<input id="fname" type="text" autocomplete="name" required>
 <label for="role">What do you need help with?</label>
 <select id="role"><option>Administrative Assistant</option><option>Executive Assistant</option><option>Senior Executive Assistant</option><option>Not sure yet</option></select>
 <label for="loc">Where is your business based?</label>
 <select id="loc"><option>United Kingdom</option><option>United States</option><option>Canada</option></select>
 <label for="email">Work email</label>
-<input id="email" type="email">
-<button type="submit">Continue</button>
+<input id="email" type="email" autocomplete="email" required>
+<p id="formmsg" role="status" style="margin:4px 0 0;font-size:14px;color:#A3262F" hidden></p>
+<button type="submit">Send</button>
 </form>
 </div>
 </div>
@@ -1077,6 +1082,15 @@ pages.forEach(function(p){p.hidden=p.dataset.page!==h});
 document.querySelectorAll('nav a').forEach(function(a){if(a.getAttribute('href')==='#'+h)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
 var cur=pages.filter(function(p){return p.dataset.page===h})[0];var bk=document.getElementById('book');if(bk)bk.hidden=(h==='apply');document.title=(h==='home'?'WER2WORK Virtually':cur.dataset.title+' | WER2WORK Virtually');window.scrollTo(0,0)}
 window.addEventListener('hashchange',show);show()})();
+</script>
+<script>
+(function(){var f=document.getElementById('bookform');if(!f)return;f.addEventListener('submit',function(e){e.preventDefault();
+var n=document.getElementById('fname').value.trim(),em=document.getElementById('email').value.trim(),m=document.getElementById('formmsg');
+if(!n||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){m.hidden=false;m.style.color='#A3262F';m.textContent='Please add your name and a valid work email.';return}
+var r=document.getElementById('role').value,l=document.getElementById('loc').value;
+var body='Name: '+n+'\nEmail: '+em+'\nLooking for: '+r+'\nBusiness based in: '+l+'\n\nI would like to book a discovery call.';
+window.location.href='mailto:admin@wer2work.com?subject='+encodeURIComponent('Discovery call request from '+n)+'&body='+encodeURIComponent(body);
+m.hidden=false;m.style.color='#2E6B3A';m.textContent='Your email app should open with your details filled in. Just press send. If it doesn\'t open, email us at admin@wer2work.com.'});})();
 </script>
 </body>
 </html>
