@@ -1,0 +1,1082 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WER2WORK Website Preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Playfair+Display:wght@600;700;800&family=Source+Serif+4:ital,wght@0,400;0,500;1,400&family=Montserrat:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#F4EFE3;--paper:#FBF8F1;--maroon:#4F1015;--maroon2:#6B1A21;--khaki:#D6CFA3;--ink:#2A1A1A;--muted:#5E4E48;--line:#E4DCCB}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-size:16px;line-height:1.6}
+a{color:var(--maroon)}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.serif{font-family:'Playfair Display',Georgia,serif}
+.label{font-family:'JetBrains Mono',monospace;font-weight:600;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--maroon2);margin:0}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;color:var(--maroon);margin:0}
+h2{font-size:clamp(32px,4vw,46px);line-height:1.1;font-weight:700}
+h3{font-size:21px;font-weight:700}
+.sub{font-family:'Source Serif 4',Georgia,serif;font-size:20px;color:var(--ink)}
+.btn{display:inline-block;background:var(--maroon);color:#fff;font-family:Montserrat,sans-serif;font-weight:600;font-size:14px;letter-spacing:.5px;text-decoration:none;padding:15px 24px;border-radius:12px}
+.btn:hover{background:var(--maroon2);color:#fff}
+.btn.ghost{background:transparent;color:var(--maroon);border:1.5px solid var(--maroon)}
+.btn.ghost:hover{background:var(--maroon);color:#fff}
+section{padding:96px 0}
+.head{display:flex;flex-direction:column;gap:14px;max-width:720px;margin-bottom:44px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:12px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.ic{width:48px;height:48px;border-radius:50%;background:var(--maroon);display:flex;align-items:center;justify-content:center}
+.ic svg{width:22px;height:22px;stroke:#fff;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+
+/* nav */
+header{position:sticky;top:0;z-index:5;background:rgba(244,239,227,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:14px 24px}
+.logo{display:flex;flex-direction:column;align-items:center;text-decoration:none;line-height:1}
+.logo b{font-family:'Playfair Display',serif;font-size:34px;color:var(--maroon);font-weight:700;letter-spacing:-6px;padding-right:6px}
+.logo span{font-family:Montserrat,sans-serif;font-size:9px;letter-spacing:3px;color:var(--maroon);margin-top:2px}
+nav{display:flex;flex-wrap:wrap;gap:26px}
+nav a{font-family:Montserrat,sans-serif;font-weight:600;font-size:13px;color:var(--ink);text-decoration:none}
+nav a:hover{color:var(--maroon)}
+.navbtns{display:flex;gap:10px}
+.navbtns .btn{padding:12px 18px;font-size:13px}
+
+/* hero */
+.hero{padding:64px 0 40px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr));gap:40px;align-items:center}
+.tag{display:flex;align-items:center;gap:10px;font-family:'JetBrains Mono',monospace;font-weight:600;font-size:12px;letter-spacing:1px;color:var(--maroon);line-height:1.5}.tag:before{content:"";flex:none;width:28px;height:2px;background:var(--maroon)}
+.hero h1{font-size:clamp(52px,7vw,92px);line-height:.95;font-weight:800;text-transform:uppercase;letter-spacing:-2px}
+.checks{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.pill{display:inline-flex;align-items:center;gap:10px;background:var(--paper);border:1.5px solid var(--maroon);border-radius:999px;padding:8px 20px 8px 8px;font-family:'Playfair Display',serif;font-weight:600;font-size:20px;color:var(--maroon)}
+.pill i{width:28px;height:28px;border-radius:50%;background:var(--maroon);display:flex;align-items:center;justify-content:center}
+.pill i svg{width:14px;height:14px;stroke:#fff;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.photo{position:relative;display:flex;justify-content:center;padding:20px 0 40px}
+.arch-back{position:absolute;width:min(420px,84%);aspect-ratio:440/670;top:4px;left:50%;transform:translateX(-44%);border:2px solid var(--maroon);border-radius:999px 999px 28px 28px}
+.arch{position:relative;width:min(420px,84%);aspect-ratio:440/670;border-radius:999px 999px 28px 28px;background:var(--khaki);overflow:hidden;display:flex;align-items:flex-end;justify-content:center}
+.arch img{width:100%;height:auto;display:block;transform:translateY(2%)}
+.flag{position:absolute;z-index:2;left:0;top:14%;display:flex;align-items:center;gap:12px;background:var(--maroon);color:#fff;border-radius:14px;padding:10px 18px 10px 10px;font-family:Montserrat,sans-serif;font-weight:700;font-size:13px;letter-spacing:1.5px;line-height:1.25;box-shadow:0 12px 30px rgba(79,16,21,.25)}
+.band{position:absolute;left:-2%;right:-2%;bottom:18px;background:var(--maroon);transform:rotate(-4deg);padding:13px 0;text-align:center;font-family:Montserrat,sans-serif;font-weight:700;letter-spacing:4px;font-size:14px;color:#F4EFE3;box-shadow:0 12px 30px rgba(79,16,21,.2)}
+
+/* stats */
+.stats{padding:40px 0 0}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:24px}
+.stat b{display:block;font-family:'Playfair Display',serif;font-size:34px;color:var(--maroon)}
+.stat span{font-size:14px;color:var(--muted)}
+.logos{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-top:40px;padding:24px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.logos .ph{padding:10px 20px;border:1.5px dashed #C9BC97;border-radius:10px;font-size:13px;color:var(--muted)}
+
+/* platform */
+.platform{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.dash{margin-top:28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:28px;align-items:center;background:var(--cream);border:1px solid var(--line);border-radius:20px;padding:32px}
+.screen{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:12px;box-shadow:0 20px 50px rgba(79,16,21,.08)}
+.bar{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--muted)}
+.dots{display:flex;gap:6px}.dots i{width:9px;height:9px;border-radius:50%;background:var(--line)}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.kpi{background:var(--cream);border-radius:10px;padding:12px}
+.kpi small{font-size:12px;color:var(--muted)}
+.kpi b{display:block;font-family:'Playfair Display',serif;font-size:24px;color:var(--maroon)}
+.chart{background:var(--cream);border-radius:10px;padding:14px;display:flex;align-items:flex-end;gap:8px;height:110px}
+.chart i{flex:1;background:var(--khaki);border-radius:4px}.chart i:last-child{background:var(--maroon)}
+.row{display:flex;justify-content:space-between;font-size:14px;padding:8px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border:0}
+.done{color:#2E6B3A;font-weight:600;font-size:12px;font-family:Montserrat,sans-serif}
+.prog{color:#8A5A00;font-weight:600;font-size:12px;font-family:Montserrat,sans-serif}
+.note{font-size:11px;color:var(--muted);font-family:Montserrat,sans-serif;letter-spacing:1px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:36px;align-items:center}
+.tools span{padding:9px 14px;border:1px solid var(--line);background:#fff;border-radius:999px;font-size:13px;font-weight:500}
+
+/* steps */
+.step b{font-family:'Playfair Display',serif;font-size:44px;color:var(--khaki);line-height:1;-webkit-text-stroke:1px var(--maroon)}
+
+/* tiers */
+.tier{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:30px;display:flex;flex-direction:column;gap:14px}
+.tier.feat{border:2px solid var(--maroon)}
+.tier ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px;font-size:15px}
+.tier li{display:flex;gap:10px;align-items:center}
+.tier li svg{width:16px;height:16px;stroke:var(--maroon);fill:none;stroke-width:2.5;flex:none}
+.tier .btn{margin-top:auto;text-align:center}
+.badge{align-self:flex-start;background:var(--khaki);color:var(--maroon);font-family:Montserrat,sans-serif;font-weight:700;font-size:11px;letter-spacing:1.5px;padding:5px 10px;border-radius:6px}
+.pricenote{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:40px;align-items:end;margin-bottom:44px}
+.pricenote p{margin:0;color:var(--muted)}
+
+/* vet + founder */
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:56px;align-items:start}
+.vet{border-top:1px solid var(--line);margin-top:24px}
+.vet div{display:flex;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-weight:500}
+.vet span{font-family:Montserrat,sans-serif;font-size:13px;font-weight:700;color:var(--maroon2)}
+blockquote{margin:0;font-family:'Source Serif 4',serif;font-size:20px;line-height:1.5;color:var(--ink)}
+figure{margin:0}figcaption{margin-top:14px;font-size:14px;color:var(--muted)}
+.founder{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:48px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:40px}
+.founder img{width:220px;height:220px;object-fit:cover;object-position:top;border-radius:50%;border:6px solid var(--khaki);justify-self:center}
+
+/* faq */
+details{border-bottom:1px solid var(--line);padding:22px 0}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;font-family:'Playfair Display',serif;font-weight:600;font-size:20px;color:var(--maroon)}
+summary::-webkit-details-marker{display:none}
+details p{margin:12px 0 0;color:var(--muted)}
+
+/* cta */
+.cta{background:var(--maroon);color:#fff;border-radius:28px;padding:56px;display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:48px;align-items:center}
+.cta h2{color:#fff;font-size:clamp(36px,4.5vw,54px)}
+.cta .italic{font-family:'Source Serif 4',serif;font-style:italic;font-size:20px;color:#F1E3D3;margin:0}
+.cta p{color:#EADBD6}
+form{background:var(--paper);color:var(--ink);border-radius:18px;padding:28px;display:flex;flex-direction:column;gap:12px}
+label{font-size:14px;font-weight:600}
+input,select{font:inherit;font-size:15px;padding:12px 14px;border-radius:10px;border:1px solid #D3C8B2;background:#fff;color:var(--ink)}
+form button{font:inherit;margin-top:6px;background:var(--maroon);color:#fff;font-family:Montserrat,sans-serif;font-weight:600;font-size:14px;padding:15px;border:0;border-radius:12px;cursor:pointer}
+footer{padding:48px 0;font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px}
+@media (max-width:640px){section{padding:64px 0}.cta,.founder{padding:28px}.flag{top:auto;bottom:90px;font-size:11px}.band{font-size:11px;letter-spacing:2px}nav,.navbtns .ghost{display:none}.hero .wrap{grid-template-columns:1fr}}
+.hero{background-image:radial-gradient(rgba(79,16,21,.14) 1px,transparent 1px);background-size:22px 22px}
+.float{position:absolute;z-index:2;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:0 18px 40px rgba(79,16,21,.14);display:flex;flex-direction:column;gap:8px;min-width:210px}
+.float .t{display:flex;align-items:center;gap:8px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1px;color:var(--muted)}
+.float b{font-family:Inter,sans-serif;font-size:15px;font-weight:600;color:var(--ink)}
+.live{width:8px;height:8px;border-radius:50%;background:#2E9E5B;box-shadow:0 0 0 4px rgba(46,158,91,.18)}
+.spark{width:22px;height:22px;border-radius:6px;background:var(--maroon);display:flex;align-items:center;justify-content:center}
+.spark svg{width:13px;height:13px;stroke:#fff;fill:none;stroke-width:2}
+.mini{display:flex;align-items:flex-end;gap:4px;height:28px}.mini i{width:10px;background:var(--khaki);border-radius:2px}.mini i:last-child{background:var(--maroon)}
+.f1{right:-4px;top:30%}.f2{left:0;bottom:110px}.f3{right:12px;top:6%;min-width:0;flex-direction:row;align-items:center;padding:10px 14px}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-bottom:40px;position:relative}
+.flow:before{content:"";position:absolute;left:12%;right:12%;top:27px;height:2px;background:repeating-linear-gradient(90deg,var(--maroon) 0 8px,transparent 8px 14px)}
+.node{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;position:relative}
+.node .ic{width:56px;height:56px;box-shadow:0 0 0 8px var(--paper)}
+.node code{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--muted)}
+.node strong{font-family:'Playfair Display',serif;font-size:20px;color:var(--maroon)}
+.stat b{font-family:'JetBrains Mono',monospace;font-weight:600;font-size:28px}
+@media (max-width:640px){.float{display:none}.flow{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px}.flow:before{display:none}}
+.sa-strip{height:6px;display:flex}.sa-strip i{flex:1}
+.pattern{height:46px;background-color:var(--maroon);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='46' height='46' viewBox='0 0 46 46'%3E%3Cpath d='M0 46 L23 0 L46 46Z' fill='%23D6CFA3'/%3E%3Cpath d='M11.5 46 L23 23 L34.5 46Z' fill='%234F1015'/%3E%3Ccircle cx='23' cy='38' r='2.5' fill='%23F4EFE3'/%3E%3C/svg%3E");background-size:46px 46px;background-repeat:repeat-x}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:40px;align-items:center}
+.clocks{background:var(--maroon);color:#fff;border-radius:22px;padding:28px;display:flex;flex-direction:column;gap:6px;box-shadow:0 24px 60px rgba(79,16,21,.22)}
+.clock{display:flex;justify-content:space-between;align-items:center;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+.clock:last-of-type{border:0}
+.clock .city{display:flex;flex-direction:column}
+.clock .city b{font-family:'Playfair Display',serif;font-size:20px}
+.clock .city small{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1px;color:#E4CFC6}
+.clock time{font-family:'JetBrains Mono',monospace;font-size:26px;font-weight:600}
+.clock.home{background:rgba(214,207,163,.16);border-radius:12px;padding:14px;border:0;margin-bottom:6px}
+.clock.home time{color:var(--khaki)}
+.proud{display:flex;align-items:center;gap:12px;font-family:'Source Serif 4',serif;font-style:italic;font-size:18px;color:var(--maroon)}
+.ubuntu{background:var(--maroon);color:#F4EFE3;text-align:center;position:relative}
+.ubuntu .inner{max-width:900px;margin:0 auto;padding:88px 24px;display:flex;flex-direction:column;align-items:center;gap:18px}
+.ubuntu q{quotes:none;font-family:'Playfair Display',serif;font-weight:700;font-size:clamp(40px,6vw,72px);line-height:1.05;color:#fff}
+.ubuntu .tr{font-family:'Source Serif 4',serif;font-style:italic;font-size:22px;color:var(--khaki);margin:0}
+.ubuntu p.body{margin:0;max-width:660px;color:#E9DCD4;font-size:17px}
+.slogan{background:var(--maroon);color:#fff;margin-top:48px}
+.slogan .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:18px 28px;padding:44px 24px;text-align:center}
+.slogan h2{color:#fff;font-size:clamp(30px,4.4vw,56px);font-weight:800;letter-spacing:-1px}
+.slogan h2 span{color:var(--khaki)}
+.proud b{font-family:'Playfair Display',serif;font-style:normal;font-weight:700;font-size:24px;color:var(--maroon)}
+.swoosh-hero{position:absolute;left:-8%;top:0;width:116%;height:96%;z-index:0;pointer-events:none}
+.arch,.arch-back{z-index:1}.band{z-index:3}
+.cta{position:relative;overflow:hidden}
+.cta>*{position:relative;z-index:1}
+.cta .swoosh-cta{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.slogan{position:relative;overflow:hidden}
+.slogan .wrap{position:relative;z-index:1}
+.slogan svg.sw{position:absolute;inset:0;width:100%;height:100%;z-index:0}
+.flagrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.flagrow small{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;letter-spacing:1px;color:var(--maroon2);margin-right:4px}
+.cchip{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 16px 7px 8px;font-family:Montserrat,sans-serif;font-weight:600;font-size:14px;color:var(--ink)}
+.cchip svg{width:34px;height:20px;border-radius:4px;flex:none}
+.glance{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin:0;background:var(--paper);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.glance div{padding:22px 24px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:6px}
+.glance dt{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1.5px;color:var(--maroon2);font-weight:600}
+.glance dd{margin:0;font-size:15px}
+.country{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:12px}
+.country .top{display:flex;align-items:center;gap:14px}
+.country svg{width:52px;height:30px;border-radius:5px;flex:none;box-shadow:0 0 0 1px var(--line)}
+.country p{margin:0;color:var(--muted);font-size:15px}
+.country small{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:1px;color:var(--maroon2);font-weight:600}
+.incl{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px;align-items:center}
+.incl span{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:14px}
+.incl span svg{width:14px;height:14px;stroke:var(--maroon);fill:none;stroke-width:3}
+.yrs{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:1px;color:var(--maroon2);font-weight:600}
+.ceo{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:48px;align-items:start}
+.ceo ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.ceo li{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line);font-size:16px}
+.ceo li svg{width:20px;height:20px;stroke:var(--maroon);fill:none;stroke-width:2.5;flex:none;margin-top:3px}
+
+/* light, airy theme */
+:root{--cream:#FFFFFF;--paper:#FAF7F1;--line:#EEE8DD;--ink:#1E1A18;--muted:#675E58;--tint:#F7EFEF;--sand:#FBF7EF}
+body{background:#fff;font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Plus Jakarta Sans',Inter,sans-serif;color:var(--ink);letter-spacing:-.02em}
+h2{font-weight:700;font-size:clamp(32px,3.6vw,48px);line-height:1.12}
+h3{font-weight:600;font-size:19px}
+.label{display:inline-block;align-self:flex-start;font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;font-size:13px;letter-spacing:.3px;text-transform:none;color:var(--maroon);background:var(--tint);padding:6px 14px;border-radius:999px}
+.sub{font-family:Inter,sans-serif;color:var(--muted)!important;font-size:19px!important;line-height:1.65}
+section{padding:120px 0}
+.head{gap:18px;margin-bottom:56px}
+header{background:rgba(255,255,255,.88);border-bottom:1px solid var(--line)}
+.sa-strip{height:4px}
+nav a{font-family:'Plus Jakarta Sans',sans-serif;font-weight:500;font-size:14px;color:var(--muted)}
+.btn{border-radius:999px;padding:15px 26px;font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;letter-spacing:0;box-shadow:0 6px 18px rgba(79,16,21,.14)}
+.btn.ghost{box-shadow:none;border:1px solid #D9CFC0;color:var(--ink)}
+.btn.ghost:hover{background:var(--sand);color:var(--ink)}
+.hero{background:linear-gradient(180deg,var(--sand) 0%,#fff 100%);padding:80px 0 56px}
+.hero h1{text-transform:none;font-weight:700;font-size:clamp(48px,6vw,80px);letter-spacing:-.04em;line-height:1.02;color:var(--ink)}
+.hero h1 span{color:var(--maroon)}
+.tag{font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;font-size:13px;letter-spacing:.3px;color:var(--maroon)}
+.pill{background:#fff;border:1px solid var(--line);font-family:'Plus Jakarta Sans',sans-serif;font-size:16px;color:var(--ink);box-shadow:0 2px 8px rgba(30,26,24,.04)}
+.pill i{width:24px;height:24px}
+.swoosh-hero path{stroke:#EFE8D2}
+.arch{background:#EFE8D2}
+.arch-back{border:1px solid #D9CFC0}
+.flag{background:#fff;color:var(--ink);border:1px solid var(--line);box-shadow:0 12px 30px rgba(30,26,24,.08)}
+.band{background:#fff;color:var(--maroon);border:1px solid var(--line);transform:rotate(-3deg);box-shadow:0 12px 30px rgba(30,26,24,.08)}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:32px;box-shadow:0 1px 3px rgba(30,26,24,.04)}
+.card p{color:var(--muted)}
+.ic{background:var(--tint)}.ic svg{stroke:var(--maroon)}
+.stat{background:#fff;border-radius:20px}.stat b{color:var(--ink)}
+.glance{background:#fff}
+.slogan{background:var(--sand);color:var(--ink);margin-top:72px}
+.slogan h2{color:var(--ink);font-weight:700}.slogan h2 span{color:var(--maroon)}
+.slogan svg.sw,.swoosh-cta{display:none}
+.platform{background:var(--sand)}
+.dash{background:#fff}
+.node .ic{box-shadow:0 0 0 8px var(--sand)}
+.clocks{background:#fff;color:var(--ink);border:1px solid var(--line);box-shadow:0 20px 50px rgba(30,26,24,.06)}
+.clock{border-bottom:1px solid var(--line)}
+.clock .city b{font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;font-size:18px}
+.clock .city small{color:var(--muted)}
+.clock.home{background:var(--tint)}.clock.home time{color:var(--maroon)}
+.step b{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:var(--tint);color:var(--maroon);-webkit-text-stroke:0;font-family:'Plus Jakarta Sans',sans-serif;font-size:15px;font-weight:700}
+#pricing{background:var(--sand)!important}
+.tier{background:#fff;border-radius:22px;padding:34px}
+.tier.feat{border:1.5px solid var(--maroon);box-shadow:0 24px 50px rgba(79,16,21,.08)}
+.badge{background:var(--tint)}
+.country{border-radius:20px}
+.ubuntu{background:var(--sand);color:var(--ink)}
+.ubuntu q{color:var(--maroon);font-weight:700}
+.ubuntu .tr{color:var(--maroon2)}
+.ubuntu p.body{color:var(--muted)}
+.founder{background:var(--sand);border-radius:28px}
+.founder img{border-color:#fff}
+blockquote{font-family:Inter,sans-serif;font-size:18px;line-height:1.65}
+summary{font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;font-size:19px;color:var(--ink)}
+.cta{background:var(--sand);color:var(--ink);border:1px solid var(--line)}
+.cta h2{color:var(--ink)}
+.cta .italic{color:var(--maroon)}
+.cta p{color:var(--muted)}
+form{background:#fff;border:1px solid var(--line);box-shadow:0 20px 50px rgba(30,26,24,.06)}
+form button{border-radius:999px}
+input,select{border-color:var(--line);border-radius:12px}
+.proud b{font-size:20px}
+footer{border-top:1px solid var(--line)}
+
+/* brand colour + marks */
+:root{--tan:#D3AE94;--sage:#E3EAD9;--mustard:#F6E7B8;--blush:#F7E1DB;--olive:#E8E6C9;--rose:#F0DADD;--teal:#DCEBE8;--hl:#FFF35C}
+.logo{line-height:1}
+.lm{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:64px;height:64px;border-radius:12px;background:var(--tan);color:#fff;flex:none}
+.lm b{font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:34px;line-height:1;color:#fff}
+.logo .lm b,.lm b{letter-spacing:0;padding:0}
+.logo .lm{margin:0}
+.lm small{font-family:Montserrat,sans-serif;font-weight:600;font-size:7px;letter-spacing:1.6px;margin-top:3px;color:#fff}
+.hero h1{color:var(--maroon)}
+.hero h1 span{color:var(--maroon);background:linear-gradient(transparent 62%,var(--hl) 62%,var(--hl) 92%,transparent 92%);padding:0 4px}
+.label{background:var(--blush)}
+.label:before{content:"";display:inline-block;width:10px;height:10px;margin-right:8px;vertical-align:0;border-radius:10px 10px 0 0;background:var(--maroon);box-shadow:0 6px 0 -1px var(--tan)}
+.moon{display:flex;flex-direction:column;align-items:center;gap:3px;width:52px;height:52px;border-radius:14px;justify-content:center}
+.moon i{display:block;width:26px;height:13px;border-radius:26px 26px 0 0;background:var(--maroon)}
+.moon i+i{width:18px;height:9px;background:var(--tan)}
+#benefits .card:nth-child(1){background:var(--sage)}
+#benefits .card:nth-child(2){background:var(--mustard)}
+#benefits .card:nth-child(3){background:var(--blush)}
+#benefits .card:nth-child(4){background:var(--teal)}
+#benefits .card:nth-child(5){background:var(--olive)}
+#benefits .card:nth-child(6){background:var(--rose)}
+#benefits .card{border:0}
+#benefits .moon{background:rgba(255,255,255,.7)}
+#benefits .card p{color:#4E4540}
+.grid3 .card:nth-child(6n+1) .ic{background:var(--sage)}
+.grid3 .card:nth-child(6n+2) .ic{background:var(--mustard)}
+.grid3 .card:nth-child(6n+3) .ic{background:var(--blush)}
+.grid3 .card:nth-child(6n+4) .ic{background:var(--teal)}
+.grid3 .card:nth-child(6n+5) .ic{background:var(--olive)}
+.grid3 .card:nth-child(6n+6) .ic{background:var(--rose)}
+.grid4 .card:nth-child(1) .ic{background:var(--sage)}.grid4 .card:nth-child(2) .ic{background:var(--mustard)}.grid4 .card:nth-child(3) .ic{background:var(--blush)}.grid4 .card:nth-child(4) .ic{background:var(--teal)}
+.country:nth-child(1){background:var(--blush);border:0}.country:nth-child(2){background:var(--teal);border:0}.country:nth-child(3){background:var(--sage);border:0}
+.country p{color:#4E4540}
+.stat:nth-child(1){background:var(--sage)}.stat:nth-child(2){background:var(--mustard)}.stat:nth-child(3){background:var(--blush)}.stat:nth-child(4){background:var(--teal)}
+.stat{border:0}.stat span{color:#4E4540}
+.step b{background:var(--mustard)}
+.badge{background:var(--mustard)}
+.arch{background:var(--tan)}
+.swoosh-hero path{stroke:var(--olive)}
+.slogan{background:var(--blush)}
+.ubuntu{background:var(--sage)}
+.ubuntu p.body{color:#4E4540}
+.cta{background:var(--blush);border:0}
+.cta p{color:#4E4540}
+
+.hero h1 span{display:inline-block;white-space:nowrap;position:relative;z-index:0;background:none;padding:0 .08em}
+.hero h1 span:after{content:"";position:absolute;z-index:-1;left:-.04em;right:-.04em;bottom:.06em;height:.38em;background:var(--hl);border-radius:.08em;transform:rotate(-1deg);opacity:.85}
+.logoimg{display:block;width:64px;height:64px;border-radius:12px}
+
+/* pages */
+main[hidden]{display:none}
+.phero{padding:96px 0 48px;background:linear-gradient(180deg,var(--sand) 0%,#fff 100%)}
+.phero .wrap{display:flex;flex-direction:column;gap:18px}
+.phero h1{font-family:'Plus Jakarta Sans',Inter,sans-serif;font-size:clamp(40px,5vw,64px);font-weight:700;letter-spacing:-.035em;line-height:1.05;color:var(--maroon);max-width:900px}
+nav a[aria-current="page"]{color:var(--maroon);font-weight:700}
+.explore a.card{text-decoration:none;color:inherit;transition:transform .15s,box-shadow .15s}
+.explore a.card:hover{transform:translateY(-3px);box-shadow:0 16px 40px rgba(30,26,24,.08)}
+.explore a.card span{margin-top:auto;font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;font-size:14px;color:var(--maroon)}
+.mvp .card:nth-child(1){background:var(--blush);border:0}.mvp .card:nth-child(2){background:var(--sage);border:0}.mvp .card:nth-child(3){background:var(--mustard);border:0}
+.mvp .label{background:rgba(255,255,255,.7)}
+.facts{display:flex;flex-wrap:wrap;gap:12px}
+.facts span{display:flex;flex-direction:column;gap:2px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 20px;font-size:15px}
+.facts b{font-family:'Plus Jakarta Sans',sans-serif;font-size:12px;font-weight:600;color:var(--maroon2)}
+.flinks{display:flex;flex-direction:column;gap:6px}.flinks a{text-decoration:none;color:var(--muted)}
+#book{padding-top:0}
+@media (max-width:640px){nav{display:flex!important;order:3;width:100%;overflow-x:auto;flex-wrap:nowrap;gap:18px;padding-bottom:6px}nav a{white-space:nowrap}}
+
+/* home editorial sections */
+:root{--pink:#FCF4F0;--pinkline:#F1DCD1}
+.ds{font-family:'Playfair Display',Georgia,serif!important;font-weight:500!important;letter-spacing:-.02em;color:var(--maroon)}
+h2.ds{font-size:clamp(36px,4.4vw,60px);line-height:1.08}
+.hs{padding:110px 0}
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:56px 96px;align-items:start}
+.col{display:flex;flex-direction:column;gap:22px}
+.lead{font-size:19px;line-height:1.75;color:var(--muted);margin:0}
+.col.lead p{margin:0}
+.lead a,.note2 a{color:var(--maroon)}
+a.ul{text-decoration:underline;text-underline-offset:4px;font-weight:600}
+.stack{display:flex;flex-direction:column;gap:22px}
+.rcard{display:flex;flex-direction:column;gap:12px;padding:36px 40px;border:1px solid var(--pinkline);border-radius:26px;background:#fff;text-decoration:none;color:inherit;transition:transform .15s,box-shadow .15s}
+.rcard:hover{transform:translateY(-2px);box-shadow:0 18px 40px rgba(79,16,21,.07)}
+.rcard.hot{background:var(--pink)}
+.rcard h3.ds{font-size:32px}
+.rcard p{margin:0;color:var(--muted);font-size:17px}
+.more{display:inline-flex;align-items:center;gap:8px;font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;font-size:15px;color:var(--maroon)}
+.more svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2}
+.center{text-align:center;display:flex;flex-direction:column;align-items:center;gap:18px;max-width:900px;margin:0 auto}
+.center .lead{max-width:640px}
+.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr));margin-top:64px;border-radius:28px;overflow:hidden}
+.duo>div{padding:72px 56px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:22px;background:var(--pink)}
+.duo>div+div{background:#F9EAE4}
+.duo h3.ds{font-size:36px}
+.duo p{margin:0;font-size:18px;color:#4E4540;max-width:520px}
+.duo .moon,.pcard .moon{background:transparent;width:auto;height:auto}
+.moon.alt i{background:var(--tan)}.moon.alt i+i{background:var(--maroon)}
+.note2{margin-top:40px;color:var(--muted);font-size:18px;max-width:none}
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:28px}
+.pcard{border:1px solid var(--line);border-radius:26px;padding:48px;display:flex;flex-direction:column;gap:18px;background:#fff}
+.pcard .moon{align-items:flex-start}
+.pcard h3.ds{font-size:34px}
+.pcard p{margin:0;color:var(--muted);font-size:17px}
+.pcard p b{color:var(--ink)}
+.pcard hr{border:0;border-top:1px solid var(--line);margin:10px 0;width:100%}
+.blushbg{background:var(--pink)}
+.trio{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:40px;margin-top:72px;padding-top:72px;border-top:1px solid var(--pinkline)}
+.trio b.ds{display:block;font-size:clamp(48px,5vw,72px);line-height:1}
+.trio p{margin:16px 0 0;color:var(--muted);font-size:17px}
+h3.sm{font-family:'Plus Jakarta Sans',sans-serif;font-size:20px;font-weight:700;color:var(--ink);margin:10px 0 0}
+.band2{position:relative;overflow:hidden;border-radius:36px;background:var(--pink);padding:96px 80px;display:flex;flex-direction:column;gap:36px}
+.band2 h2.ds{max-width:640px;position:relative;font-size:clamp(34px,4vw,54px)}
+.wm{position:absolute;right:-40px;top:-60px;display:flex;gap:0;filter:blur(14px);opacity:.55;pointer-events:none}
+.wm span{font-family:'Playfair Display',serif;font-weight:700;font-size:420px;line-height:1;color:var(--tan)}
+@media (max-width:640px){.band2{padding:48px 28px}.duo>div{padding:44px 24px}.pcard{padding:32px}.rcard{padding:28px}.wm span{font-size:240px}}
+
+/* added sections */
+h2.ds em{font-style:italic}
+.hgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:64px 72px;margin-top:80px}
+.hgrid>div{display:flex;flex-direction:column;gap:16px}
+.hgrid svg{width:56px;height:56px}
+.hgrid h3{font-family:Inter,sans-serif;font-weight:500;font-size:24px;letter-spacing:-.01em;color:var(--ink);margin-top:10px}
+.hgrid p{margin:0;color:var(--muted);font-size:16px;line-height:1.85}
+.sandbg{background:#F8F6F1}
+.bcard{background:#fff;border-radius:26px;padding:40px;min-height:340px;display:flex;flex-direction:column;gap:16px}
+.bcard .pill2{align-self:flex-start;padding:8px 18px;border-radius:999px;font-size:15px;color:var(--ink);margin-bottom:auto}
+.bcard h3.ds{font-size:38px;margin-top:60px}
+.bcard p{margin:0;font-size:17px;color:#3E3632;max-width:360px}
+.qgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:48px 64px;margin-top:64px;max-width:900px}
+.qgrid>div{display:flex;align-items:center;gap:24px}
+.qi{width:64px;height:64px;border-radius:14px;background:#F6F3EE;display:flex;align-items:center;justify-content:center;flex:none;color:var(--maroon);box-shadow:0 1px 2px rgba(30,26,24,.06)}
+.qi svg{width:34px;height:34px;fill:currentColor}
+.qgrid b{font-family:Inter,sans-serif;font-weight:500;font-size:26px;color:var(--ink)}
+.cmpwrap{overflow-x:auto;padding-bottom:8px}
+.cmp{display:grid;grid-template-columns:repeat(4,minmax(250px,1fr));gap:22px;min-width:1060px}
+.ccol{border:1px solid var(--line);border-radius:24px;overflow:hidden;background:#fff}
+.ccol .ch{background:#F2EFEA;padding:28px 24px;text-align:center}
+.ccol .ch h3.ds{font-size:30px}
+.ccol .ch p{margin:6px 0 0;font-size:15px;color:var(--ink)}
+.ccol ul{list-style:none;margin:0;padding:8px 28px 24px}
+.ccol li{display:flex;gap:14px;padding:20px 0;border-bottom:1px solid var(--line)}
+.ccol li:last-child{border:0}
+.ccol li svg{width:22px;height:22px;flex:none;fill:none;stroke:#C9C2B9;stroke-width:1.6;margin-top:2px}
+.ccol li b{display:block;font-size:16px;font-weight:600;color:#3E3632}
+.ccol li span{display:block;font-size:14.5px;color:var(--muted);margin-top:4px;line-height:1.55}
+.ccol.hot{border:1.5px solid var(--maroon);background:var(--pink)}
+.ccol.hot .ch{background:var(--blush)}
+.ccol.hot li{border-color:var(--pinkline)}
+.ccol.hot li svg{stroke:var(--maroon)}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-top:44px}
+.fcard{display:flex;align-items:center;gap:16px;padding:26px 24px;border:1px solid var(--line);border-radius:22px;text-decoration:none;color:var(--ink);background:#fff;transition:transform .15s,box-shadow .15s}
+.fcard:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(30,26,24,.07)}
+.fi{width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.fi svg{width:30px;height:30px;fill:currentColor}
+.fcard b{font-family:Inter,sans-serif;font-weight:600;font-size:18px;line-height:1.3;flex:1}
+.fa{font-size:20px;color:var(--maroon)}
+
+.founder img.fphoto{width:100%;max-width:380px;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 25%;border-radius:28px;border:0;justify-self:center;box-shadow:0 24px 60px rgba(79,16,21,.12)}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:28px;margin-top:64px}
+.tcard{background:#fff;border:1px solid var(--line);border-radius:26px;overflow:hidden;display:flex;flex-direction:column}
+.tcard img,.tcard .tph{width:100%;aspect-ratio:4/4.2;object-fit:cover;object-position:center 22%;display:block}
+.tph{background:var(--pink);display:flex;align-items:center;justify-content:center}
+.tph span{font-family:'Playfair Display',serif;font-size:72px;color:var(--tan)}
+.tcard>div:last-child{padding:28px 30px 32px;display:flex;flex-direction:column;gap:8px}
+.tcard h3.ds{font-size:28px}
+.tcard .role{margin:0;font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;font-size:14px;color:var(--maroon2)}
+.tcard p{margin:0;color:var(--muted);font-size:16px}
+@media (max-width:640px){.navbtns .ghost{display:inline-flex!important}.navbtns .btn{padding:10px 14px;font-size:12px}}
+#book[hidden]{display:none}
+.vision{display:block;margin-top:14px;font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:clamp(21px,2vw,25px);line-height:1.45;color:var(--maroon)!important}
+.vision em{font-style:normal;background:linear-gradient(transparent 58%,var(--hl) 58%,var(--hl) 92%,transparent 92%);padding:0 2px}
+.moons{width:64px;height:26px;display:block}
+.glabel{display:flex;align-items:center;gap:12px}
+.glabel span{font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;font-size:15px;color:var(--maroon)}
+.label{display:inline-flex;align-items:center;gap:0;padding:7px 16px 7px 14px}
+.label:before{content:"";display:inline-block;width:30px;height:12px;margin-right:10px;border-radius:0;box-shadow:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 26'%3E%3Cpath d='M2 1A12 12 0 0 1 2 25Z' fill='%234F1015'/%3E%3Cpath d='M15 1A12 12 0 0 1 15 25Z' fill='%236B1A21'/%3E%3Cpath d='M28 1A12 12 0 0 1 28 25Z' fill='%23B3989A'/%3E%3Cpath d='M41 1A12 12 0 0 1 41 25Z' fill='%23CDB6B6'/%3E%3C/svg%3E") no-repeat left center/contain}
+.bic{height:56px;width:auto;max-width:96px;object-fit:contain;object-position:left center;display:block}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:56px 64px}
+.vgrid>div{display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px}
+.vgrid .bic{height:64px;object-position:center}
+.vgrid h3{font-family:'Plus Jakarta Sans',sans-serif;font-size:22px;font-weight:700;color:var(--ink);margin-top:6px}
+.vgrid p{margin:0;color:var(--muted);font-size:16px;max-width:320px}
+.slogan{background:#F3EFE2 url("pattern-cream.jpg") center/100% 100% no-repeat!important}
+.slogan svg.sw{display:none!important}
+.slogan .wrap{padding-top:64px!important;padding-bottom:64px!important}
+.cta{background:var(--tan)!important}
+.cta p{color:#3A302B!important}
+.cta .italic{color:var(--maroon)!important}
+.cta>div>.label{background:rgba(255,255,255,.5)!important}
+.phero.pat{background:linear-gradient(90deg,#fff 0%,rgba(255,255,255,.92) 38%,rgba(255,255,255,.15) 75%),url("pattern.jpg") center/cover no-repeat;padding-bottom:96px}
+.tiertop{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:6px}
+.tiertop .bic{height:52px}
+.lvl{width:44px;height:18px}
+.tier.feat .tiertop{margin-top:4px}
+@media (max-width:640px){.phero.pat{background:linear-gradient(180deg,#fff 0%,rgba(255,255,255,.85) 100%),url("pattern.jpg") center/cover}}
+.phero.pat.pink{background:linear-gradient(90deg,#fff 0%,rgba(255,255,255,.92) 38%,rgba(255,255,255,.1) 75%),url("pattern-pink.jpg") center 70%/cover no-repeat}
+.phero.pat.alt{background:linear-gradient(90deg,#fff 0%,rgba(255,255,255,.92) 40%,rgba(255,255,255,.15) 78%),url("pattern.jpg") left 20%/160% auto no-repeat}
+.phero.pat.alt2{background:linear-gradient(90deg,#fff 0%,rgba(255,255,255,.92) 40%,rgba(255,255,255,.1) 78%),url("pattern-pink.jpg") right 30%/150% auto no-repeat}
+.plan90{gap:0;padding:8px 22px}
+.plan90 .ph{padding:18px 0;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:4px}
+.plan90 .pd{font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:12px;letter-spacing:1px;color:var(--maroon2)}
+.plan90 b{font-family:'Plus Jakarta Sans',sans-serif;font-size:19px;color:var(--ink)}
+.plan90 p{margin:0;font-size:14.5px;color:var(--muted)}
+.plan90 i{display:block;height:8px;border-radius:99px;background:var(--sand);margin-top:8px;overflow:hidden}
+.plan90 em{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--tan),var(--maroon))}
+.plan90 .goal{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 0 12px;flex-wrap:wrap}
+.plan90 .goal span{font-size:13px;color:var(--muted)}
+.plan90 .goal b{font-size:18px;color:var(--maroon);background:linear-gradient(transparent 60%,var(--hl) 60%)}
+.clock{gap:16px}
+.clock time{margin-left:auto}
+.on{display:inline-flex;align-items:center;gap:8px;font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;font-size:13px;color:#2E6B3A;background:#E7F1EA;padding:6px 12px;border-radius:999px;white-space:nowrap}
+.on i{width:8px;height:8px;border-radius:50%;background:#2E9E5B;box-shadow:0 0 0 3px rgba(46,158,91,.18)}
+#team[hidden]{display:none!important}
+.grid2c{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:18px}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="wg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E7B3BF"/><stop offset="1" stop-color="#D3AE94"/></linearGradient></defs></svg>
+
+<header>
+<div class="sa-strip" aria-hidden="true"><i style="background:#007A4D"></i><i style="background:#FFB81C"></i><i style="background:#000"></i><i style="background:#fff"></i><i style="background:#E03C31"></i><i style="background:#001489"></i></div>
+<div class="nav wrap">
+<a class="logo" href="#home" aria-label="WER2WORK home"><img class="logoimg" src="logo.png" alt="WER2WORK" width="64" height="64"></a>
+<nav aria-label="Main">
+<a href="#services">Services</a>
+<a href="#roles">Roles</a>
+<a href="#how-it-works">How it works</a>
+<a href="#where-we-work">Where we work</a>
+<a href="#about">About us</a>
+<a href="#faq">FAQ</a>
+</nav>
+<div class="navbtns">
+<a class="btn ghost" href="#apply">Apply as an EA</a>
+<a class="btn" href="#contact">Hire talent</a>
+</div>
+</div>
+</header>
+
+<main data-page="home" data-title="Home">
+<section class="hero" id="top">
+<div class="wrap">
+<div style="display:flex;flex-direction:column;gap:26px">
+<span class="tag">TECH ENABLED EA SERVICES FOR UK, USA AND CANADIAN FOUNDERS</span>
+<div class="flagrow" aria-label="Countries we serve"><small>SERVING FOUNDERS IN</small><span class="cchip"><svg viewBox="0 0 60 30" aria-hidden="true"><rect width="60" height="30" fill="#012169"/><path d="M0 0L60 30M60 0L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0L60 30M60 0L0 30" stroke="#C8102E" stroke-width="2"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="6"/></svg>United Kingdom</span><span class="cchip"><svg viewBox="0 0 60 30" aria-hidden="true"><rect width="60" height="30" fill="#fff"/><rect y="0.00" width="60" height="2.31" fill="#B22234"/><rect y="4.62" width="60" height="2.31" fill="#B22234"/><rect y="9.23" width="60" height="2.31" fill="#B22234"/><rect y="13.85" width="60" height="2.31" fill="#B22234"/><rect y="18.46" width="60" height="2.31" fill="#B22234"/><rect y="23.08" width="60" height="2.31" fill="#B22234"/><rect y="27.69" width="60" height="2.31" fill="#B22234"/><rect width="26" height="16.15" fill="#3C3B6E"/></svg>United States</span><span class="cchip"><svg viewBox="0 0 60 30" aria-hidden="true"><rect width="60" height="30" fill="#fff"/><rect width="15" height="30" fill="#D52B1E"/><rect x="45" width="15" height="30" fill="#D52B1E"/><path d="M30 5l2 4 3-1-1 5 4-3 1 2 3-1-2 5 2 1-6 2 1 3-5-1v5h-2v-5l-5 1 1-3-6-2 2-1-2-5 3 1 1-2 4 3-1-5 3 1z" fill="#D52B1E"/></svg>Canada</span></div>
+<h1>Get your<br><span>time back.</span></h1>
+<p class="sub" style="margin:0;max-width:520px">World class Executive Assistants from South Africa for founders in the UK, USA and Canada. We don't just support your business, we take your vision as our own.</p>
+<div class="checks">
+<span class="pill"><i><svg viewBox="0 0 24 24"><path d="M5 12l5 5L19 7"/></svg></i>Save time.</span>
+<span class="pill" style="margin-left:28px"><i><svg viewBox="0 0 24 24"><path d="M5 12l5 5L19 7"/></svg></i>Access top talent.</span>
+<span class="pill"><i><svg viewBox="0 0 24 24"><path d="M5 12l5 5L19 7"/></svg></i>Scale faster.</span>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:12px">
+<a class="btn" href="#contact">Book a discovery call</a>
+<a class="btn ghost" href="#how-it-works">See how it works</a>
+</div>
+<p class="proud" style="margin:0"><svg width="30" height="20" viewBox="0 0 60 40" aria-hidden="true" style="border-radius:3px;flex:none"><rect width="60" height="40" fill="#001489"/><rect width="60" height="20" fill="#E03C31"/><path d="M-2 -1 L30 20 L62 20 M-2 41 L30 20" stroke="#fff" stroke-width="14" fill="none"/><path d="M-2 -1 L30 20 L62 20 M-2 41 L30 20" stroke="#007A4D" stroke-width="8" fill="none"/><path d="M0 9 L17 20 L0 31 Z" fill="#000" stroke="#FFB81C" stroke-width="3"/></svg><b>Global Standard. African Excellence.</b></p>
+</div>
+
+<div class="photo">
+<svg class="swoosh-hero" viewBox="0 0 600 700" preserveAspectRatio="none" aria-hidden="true" style="overflow:visible"><path d="M70 620 C 40 430, 120 230, 270 150 C 390 90, 500 110, 570 190" fill="none" stroke="#D6CFA3" stroke-width="58" stroke-linecap="round"/></svg>
+<div class="arch-back" aria-hidden="true"></div>
+<div class="arch"><img src="wethu-hero.jpg" alt="Wethu Gumede, founder of WER2WORK" style="transform:none;height:100%;object-fit:cover;object-position:center top"></div>
+<div class="flag">
+<svg width="44" height="30" viewBox="0 0 60 40" aria-hidden="true" style="border-radius:4px;flex:none"><rect width="60" height="40" fill="#001489"/><rect width="60" height="20" fill="#E03C31"/><path d="M-2 -1 L30 20 L62 20 M-2 41 L30 20" stroke="#fff" stroke-width="14" fill="none"/><path d="M-2 -1 L30 20 L62 20 M-2 41 L30 20" stroke="#007A4D" stroke-width="8" fill="none"/><path d="M0 9 L17 20 L0 31 Z" fill="#000" stroke="#FFB81C" stroke-width="3"/></svg>
+<span>SOUTH AFRICAN<br>TALENT</span>
+</div>
+<div class="float f3"><span class="live"></span><span class="t" style="color:var(--ink)">YOUR EA IS ONLINE</span></div>
+<div class="float f1"><span class="t"><span class="spark"><svg viewBox="0 0 24 24"><path d="M12 3l2.5 5.5L20 11l-5.5 2.5L12 19l-2.5-5.5L4 11l5.5-2.5z"/></svg></span>AI ASSIST</span><b>Inbox triaged</b><span style="font-size:13px;color:var(--muted)">6 emails need your reply</span></div>
+<div class="float f2"><span class="t">WEEKLY REPORT</span><div style="display:flex;align-items:flex-end;justify-content:space-between;gap:16px"><b>Ready to view</b><span class="mini" aria-hidden="true"><i style="height:40%"></i><i style="height:65%"></i><i style="height:50%"></i><i style="height:80%"></i><i style="height:100%"></i></span></div></div>
+<div class="band">RECLAIM UP TO 32 HOURS A WEEK</div>
+</div>
+</div>
+</section>
+
+<section class="stats" aria-label="At a glance" style="padding-top:24px">
+<div class="wrap">
+<div class="grid4">
+<div class="stat"><b>32 hrs</b><span>saved per founder, every week</span></div>
+<div class="stat"><b>1 day</b><span>response on every email and call</span></div>
+<div class="stat"><b>AI trained</b><span>EAs skilled in the latest AI tools</span></div>
+<div class="stat"><b>Guaranteed</b><span>free replacement if your EA leaves</span></div>
+</div>
+</div>
+</section>
+
+<section aria-label="At a glance" style="padding:64px 0 0">
+<div class="wrap">
+<div class="head" style="margin-bottom:28px"><p class="label">At a glance</p><h2>Your Executive Assistant, in short.</h2></div>
+<dl class="glance">
+<div><dt>THE ROLE</dt><dd>A dedicated Executive Assistant who works only for your business, full time.</dd></div>
+<div><dt>WHO IT'S FOR</dt><dd>Founders and CEOs of fast growing businesses in the UK, USA and Canada.</dd></div>
+<div><dt>WHAT THEY HANDLE</dt><dd>Diary, inbox, travel, meeting prep, expenses and projects.</dd></div>
+<div><dt>TOOLS</dt><dd>Google Workspace, Microsoft 365, Slack, Zoom, Calendly, HubSpot and AI tools.</dd></div>
+<div><dt>WHERE YOUR EA IS</dt><dd>South Africa, working your business hours.</dd></div>
+<div><dt>HOW YOU HIRE</dt><dd>Fully managed. We employ, pay and support your EA. You pay one monthly fee.</dd></div>
+<div><dt>LEVELS</dt><dd>Administrative Assistant, Executive Assistant and Senior Executive Assistant.</dd></div>
+<div><dt>CONTRACT</dt><dd>Month to month. No long lock in.</dd></div>
+</dl>
+</div>
+</section>
+
+<section class="slogan" aria-label="Our slogan" style="padding:0">
+<svg class="sw" viewBox="0 0 1000 150" preserveAspectRatio="none" aria-hidden="true"><path d="M-20 170 C 200 20, 520 -10, 1020 110" fill="none" stroke="#651820" stroke-width="40" stroke-linecap="round"/></svg>
+<div class="wrap">
+<svg width="54" height="36" viewBox="0 0 60 40" aria-hidden="true" style="border-radius:3px;flex:none"><rect width="60" height="40" fill="#001489"/><rect width="60" height="20" fill="#E03C31"/><path d="M-2 -1 L30 20 L62 20 M-2 41 L30 20" stroke="#fff" stroke-width="14" fill="none"/><path d="M-2 -1 L30 20 L62 20 M-2 41 L30 20" stroke="#007A4D" stroke-width="8" fill="none"/><path d="M0 9 L17 20 L0 31 Z" fill="#000" stroke="#FFB81C" stroke-width="3"/></svg>
+<h2>Global Standard. <span>African Excellence.</span></h2>
+</div>
+</section>
+
+<section class="hs" style="padding-top:110px">
+<div class="wrap">
+<h2 class="ds center" style="display:block;max-width:none">What your <em>Executive Assistant</em> handles</h2>
+<div class="hgrid">
+<div><img class="bic" src="icons/swirl.png" alt=""><h3>Calendar and scheduling</h3><p>Keeps busy diaries in order across UK, US and Canadian time zones, protects your focus time and sorts clashes before they reach you.</p></div>
+<div><img class="bic" src="icons/clover.png" alt=""><h3>Inbox and communication</h3><p>Triages your email, flags what needs you, drafts replies and keeps investors, clients and your team in the loop.</p></div>
+<div><img class="bic" src="icons/chev.png" alt=""><h3>Travel and logistics</h3><p>Books local and international travel and builds itineraries with a plan B ready.</p></div>
+<div><img class="bic" src="icons/s.png" alt=""><h3>Meetings and documents</h3><p>Prepares agendas, briefs, decks and reports, then tracks the actions after every meeting.</p></div>
+<div><img class="bic" src="icons/star.png" alt=""><h3>Expenses and admin</h3><p>Handles receipts, invoices, expense claims and card reconciliations in tools like Xero, Dext or Expensify.</p></div>
+<div><img class="bic" src="icons/steps.png" alt=""><h3>Projects and follow through</h3><p>Tracks deadlines, chases open items and does the research you need before a decision.</p></div>
+</div>
+<p class="center note2"><a class="ul" href="#services">See everything your EA can take on</a></p>
+</div>
+</section>
+<section class="hs" style="padding-top:0">
+<div class="wrap split">
+<div class="col">
+<h2 class="ds">Which role is right for your business?</h2>
+<p class="lead">All three take admin off your plate. The difference is how much of your week they own and how senior the work is. Every role is built for founders in the <a href="#where-we-work">UK, USA and Canada</a>.</p>
+<p class="lead">Compare them side by side: <a class="ul" href="#roles">see all roles and what's included</a>.</p>
+</div>
+<div class="stack">
+<a class="rcard" href="#roles"><h3 class="ds">Administrative Assistant</h3><p>Keeps the everyday running: inbox, diary, bookings, documents and data entry.</p><span class="more">See the role <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+<a class="rcard hot" href="#roles"><h3 class="ds">Executive Assistant</h3><p>Works directly with you: calendar, communication, travel, meetings and follow through.</p><span class="more">See the role <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+<a class="rcard" href="#roles"><h3 class="ds">Senior Executive Assistant</h3><p>Your right hand: projects, research, automation and liaison with your board, clients and partners.</p><span class="more">See the role <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+</div>
+</div>
+</section>
+
+<section class="hs">
+<div class="wrap">
+<div class="center"><h2 class="ds">Executive Assistant or Senior Executive Assistant?</h2><p class="lead">Both work closely with you. The difference is how much of your business they take on.</p></div>
+<div class="duo">
+<div><span class="moon" aria-hidden="true"><i></i><i></i></span><h3 class="ds">Executive Assistant</h3><p>Owns your diary, inbox, travel, meeting prep and expenses, and keeps investors and clients moving. Two to five years of experience supporting busy leaders.</p></div>
+<div><span class="moon alt" aria-hidden="true"><i></i><i></i></span><h3 class="ds">Senior Executive Assistant</h3><p>Adds project tracking, research for decisions and automation with Zapier, Make and AI tools. Acts as your link to your board, clients and partners. Five to ten years of experience at senior level.</p></div>
+</div>
+<p class="center note2">Not sure which level fits? Tell us about the work on your <a class="ul" href="#contact">discovery call</a> and we'll help you choose.</p>
+</div>
+</section>
+
+<section class="hs">
+<div class="wrap">
+<div class="pair">
+<div class="pcard"><span class="moon" aria-hidden="true"><i></i><i></i></span><h3 class="ds">Your EA works with you</h3><p>A dedicated assistant who works only for your business, in your hours, on your tools. They learn how you work and get better every month.</p><hr><p><b>Best for:</b> founders who want a right hand, not a freelancer they have to manage.</p></div>
+<div class="pcard"><span class="moon alt" aria-hidden="true"><i></i><i></i></span><h3 class="ds">We handle everything else</h3><p>WER2WORK employs your EA in South Africa and takes care of payroll, tax, legal, HR, equipment, IT and ongoing support.</p><hr><p><b>Best for:</b> dedicated support without setting up anything overseas. <a class="ul" href="#how-it-works">See how it works</a>.</p></div>
+</div>
+</div>
+</section>
+
+<section class="hs sandbg">
+<div class="wrap">
+<div class="center"><h2 class="ds">Our managed service supports you well beyond the hire.</h2><p class="lead">We handle payroll, tax, HR, equipment and IT, and keep your EA growing through training and regular check ins.</p></div>
+<div class="grid3" style="margin-top:56px">
+<div class="bcard"><span class="pill2" style="background:var(--mustard)">First</span><h3 class="ds">We onboard</h3><p>Kit, access and a clear handover plan, so your EA is useful from week one.</p></div>
+<div class="bcard"><span class="pill2" style="background:var(--teal)">Second</span><h3 class="ds">We train</h3><p>Ongoing training in AI tools and new ways of working, so your EA keeps getting better.</p></div>
+<div class="bcard"><span class="pill2" style="background:var(--sage)">Third</span><h3 class="ds">We retain</h3><p>Fair pay, real support and regular check ins keep great EAs with you. If one leaves, we replace them at no cost.</p></div>
+</div>
+<p class="center note2"><a class="ul" href="#how-it-works">See how it works</a></p>
+</div>
+</section>
+<section class="hs">
+<div class="wrap split">
+<div class="col"><h2 class="ds">What an Executive Assistant costs</h2></div>
+<div class="col lead">
+<p>Your fee is tailored to the role. It comes down to the level of experience you need and the scope of the work.</p>
+<p>An assistant who runs projects and automation is a different hire from one who keeps your inbox, diary and travel in order. That's why we have <a class="ul" href="#roles">three levels</a>.</p>
+<p>Every level is one all in monthly fee that covers salary, payroll, tax, legal, equipment and IT support. UK founders are billed in pounds, and contracts are month to month.</p>
+<p>Tell us about the role and we'll give you a <a class="ul" href="#contact">tailored quote</a>.</p>
+</div>
+</div>
+</section>
+
+<section class="hs blushbg">
+<div class="wrap">
+<div class="split">
+<div class="col"><h2 class="ds">Vetted before you meet them</h2><a class="btn ghost" href="#how-it-works" style="align-self:flex-start">See how we vet our EAs</a></div>
+<div class="col lead">
+<p>Every candidate goes through a structured, multi step assessment before you see a profile.</p>
+<p>It covers background checks, a skills assessment, a written communication test, an AI tools test and a culture and values interview. We're looking for people who think clearly, communicate well and care about doing great work.</p>
+</div>
+</div>
+<div class="trio">
+<div><b class="ds">Top 5%</b><p>of applicants become WER2WORK EAs</p></div>
+<div><b class="ds">1 day</b><p>response on every email and call</p></div>
+<div><b class="ds">Founder led</b><p>Built and run by Wethu Gumede. <a class="ul" href="#about">Read our story</a></p></div>
+</div>
+</div>
+</section>
+
+<section class="hs">
+<div class="wrap split">
+<div class="col">
+<h2 class="ds">What we look for in an Executive Assistant</h2>
+<p class="lead">The right years of experience for their level, from Administrative Assistant to Senior EA, along with a track record of handling sensitive information and keeping a busy office running.</p>
+</div>
+<div class="col lead">
+<p>They also need to be confident with Google Workspace, Microsoft 365, Calendly, Notion and AI assistants, write and speak excellent English, and be available for your time zone, whether that's the UK, the US or Canada.</p>
+<h3 class="sm">Judgment you can rely on</h3>
+<p>Beyond experience, we look at how a candidate handles competing priorities, spots problems early and gets on with it without being chased. That's what lets an EA act on your behalf.</p>
+<p>Got more questions? <a class="ul" href="#faq">Read our FAQ</a>.</p>
+</div>
+</div>
+</section>
+
+<section class="hs">
+<div class="wrap">
+<h2 class="ds">Our EAs deliver excellence</h2>
+<p class="lead" style="margin-top:18px">Every WER2WORK EA is assessed on the qualities founders rely on most.</p>
+<div class="qgrid"><div><span class="qi" aria-hidden="true"><svg viewBox="0 0 40 40"><circle cx="14" cy="20" r="11"/><circle cx="26" cy="20" r="11" fill-opacity=".55"/></svg></span><b>Communication</b></div><div><span class="qi" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M20 4l6 10-6 6-6-6zM36 20l-10 6-6-6 6-6zM20 36l-6-10 6-6 6 6zM4 20l10-6 6 6-6 6z"/></svg></span><b>Problem solving</b></div><div><span class="qi" aria-hidden="true"><svg viewBox="0 0 40 40"><g stroke="currentColor" stroke-width="4" stroke-linecap="round"><path d="M20 5v30M5 20h30M9.4 9.4l21.2 21.2M30.6 9.4L9.4 30.6"/></g></svg></span><b>Reliability</b></div><div><span class="qi" aria-hidden="true"><svg viewBox="0 0 40 40"><ellipse cx="20" cy="9" rx="15" ry="4"/><ellipse cx="20" cy="20" rx="15" ry="5"/><ellipse cx="20" cy="31" rx="15" ry="4"/></svg></span><b>Productivity</b></div><div><span class="qi" aria-hidden="true"><svg viewBox="0 0 40 40"><rect x="5" y="5" width="10" height="10"/><rect x="25" y="5" width="10" height="10"/><rect x="15" y="15" width="10" height="10"/><rect x="5" y="25" width="10" height="10"/><rect x="25" y="25" width="10" height="10"/></svg></span><b>Collaboration</b></div><div><span class="qi" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M20 3a17 17 0 1 0 0.01 0zM20 10c1 6 4 9 10 10-6 1-9 4-10 10-1-6-4-9-10-10 6-1 9-4 10-10z" fill-rule="evenodd"/></svg></span><b>Adaptability</b></div></div>
+</div>
+</section>
+<section class="hs" style="padding-top:0">
+<div class="wrap">
+<div class="center" style="margin-bottom:56px"><h2 class="ds">How WER2WORK compares</h2><p class="lead">The support you get depends on who you hire through.</p></div>
+<div class="cmpwrap"><div class="cmp"><div class="ccol"><div class="ch"><h3 class="ds">Recruiting agencies</h3><p>Help finding a direct hire</p></div><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>Talent search</b><span>A recruiter finds candidates for your opening.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>Candidate assessment</b><span>The agency screens candidates. You interview and choose.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>How you hire</b><span>You employ them directly.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>Payroll and admin</b><span>Your company handles employment, payroll and tax.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>Ongoing support</b><span>Usually ends once the hire is made.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>Your role</b><span>Choose, onboard and manage your hire.</span></div></li></ul></div><div class="ccol hot"><div class="ch"><h3 class="ds">WER2WORK</h3><p>A dedicated EA, fully managed</p></div><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6"/></svg><div><b>Talent search</b><span>We source candidates around your role and how you work.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6"/></svg><div><b>Candidate assessment</b><span>Only the top 5% pass our assessments before you meet them.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6"/></svg><div><b>How you hire</b><span>Full time, fully managed, month to month.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6"/></svg><div><b>Payroll and admin</b><span>We handle payroll, tax, legal, HR, equipment and IT.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6"/></svg><div><b>Ongoing support</b><span>Onboarding, AI training, regular check ins, a dedicated account manager and a replacement guarantee.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6"/></svg><div><b>Your role</b><span>Pick your match and direct their day to day work.</span></div></li></ul></div><div class="ccol"><div class="ch"><h3 class="ds">Freelance platforms</h3><p>A marketplace of freelancers</p></div><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>Talent search</b><span>You browse profiles or post a job.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>Candidate assessment</b><span>You review experience and fit yourself.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>How you hire</b><span>Hourly or project work, often shared with other clients.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>Payroll and admin</b><span>Payment tools vary. You manage the rest.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>Ongoing support</b><span>Platform support only.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>Your role</b><span>Find, brief and manage the freelancer.</span></div></li></ul></div><div class="ccol"><div class="ch"><h3 class="ds">Hiring locally</h3><p>Your own in house hire</p></div><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>Talent search</b><span>You advertise and search yourself.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>Candidate assessment</b><span>You screen and interview every candidate.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>How you hire</b><span>A permanent employee on your payroll.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>Payroll and admin</b><span>You handle payroll, tax, HR, office and equipment.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>Ongoing support</b><span>Up to you.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>Your role</b><span>Do it all, at local salary costs.</span></div></li></ul></div></div></div>
+<p class="center note2"><a class="ul" href="#contact">Book a discovery call</a> to see if WER2WORK is the right fit.</p>
+</div>
+</section>
+<section id="benefits">
+<div class="wrap">
+<div class="head"><p class="label">Why WER2WORK</p><h2>Why founders choose WER2WORK.</h2></div>
+<div class="grid3">
+<div class="card"><span class="moon" aria-hidden="true"><i></i><i></i></span><h3>Dedicated to you</h3><p>Your EA works only for your business. No sharing, no juggling other clients.</p></div>
+<div class="card"><span class="moon" aria-hidden="true"><i></i><i></i></span><h3>Fully managed</h3><p>We employ, pay and look after your EA in South Africa. No overseas payroll or HR for you.</p></div>
+<div class="card"><span class="moon" aria-hidden="true"><i></i><i></i></span><h3>Top 5% only</h3><p>Every EA passes our skills, communication and AI tools assessments before you meet them.</p></div>
+<div class="card"><span class="moon" aria-hidden="true"><i></i><i></i></span><h3>Works your hours</h3><p>UK hours, US East Coast or Canadian Eastern time. Your day is their day.</p></div>
+<div class="card"><span class="moon" aria-hidden="true"><i></i><i></i></span><h3>Month to month</h3><p>No long contracts. We keep your business by doing great work.</p></div>
+<div class="card"><span class="moon" aria-hidden="true"><i></i><i></i></span><h3>Guaranteed</h3><p>If your EA leaves, we replace them at no extra cost.</p></div>
+</div>
+</div>
+</section>
+
+<section class="hs" style="padding-top:0">
+<div class="wrap">
+<h2 class="ds">See how WER2WORK fits your business</h2>
+<p class="lead" style="margin-top:18px">Explore the roles, support and questions most relevant to you.</p>
+<div class="fgrid"><a class="fcard" href="#contact"><span class="fi" style="color:var(--maroon);background:var(--blush)"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="16"/></svg></span><b>Solo founders</b><span class="fa" aria-hidden="true">&#8599;</span></a><a class="fcard" href="#roles"><span class="fi" style="color:var(--maroon);background:var(--teal)"><svg viewBox="0 0 40 40"><path d="M4 36a16 16 0 0 1 32 0zM20 4a10 10 0 1 1-.01 0z"/></svg></span><b>Startups</b><span class="fa" aria-hidden="true">&#8599;</span></a><a class="fcard" href="#services"><span class="fi" style="color:var(--maroon);background:var(--sage)"><svg viewBox="0 0 40 40"><rect x="4" y="18" width="18" height="18"/><rect x="18" y="4" width="18" height="18" fill-opacity=".6"/></svg></span><b>Small businesses</b><span class="fa" aria-hidden="true">&#8599;</span></a><a class="fcard" href="#roles"><span class="fi" style="color:var(--maroon);background:var(--mustard)"><svg viewBox="0 0 40 40"><path d="M20 4l16 9H4zM7 16h5v14H7zM17.5 16h5v14h-5zM28 16h5v14h-5zM4 32h32v4H4z"/></svg></span><b>Law firms</b><span class="fa" aria-hidden="true">&#8599;</span></a><a class="fcard" href="#how-it-works"><span class="fi" style="color:var(--maroon);background:var(--rose)"><svg viewBox="0 0 40 40"><path d="M20 2A18 18 0 1 0 38 20H28A8 8 0 1 1 20 12z"/></svg></span><b>Professional services</b><span class="fa" aria-hidden="true">&#8599;</span></a></div>
+</div>
+</section>
+<section class="hs" style="padding-top:0">
+<div class="wrap">
+<div class="band2">
+<div class="wm" aria-hidden="true"><span>W</span><span>W</span></div>
+<h2 class="ds">The right choice depends on how much of your week you want back.</h2>
+<div style="display:flex;flex-wrap:wrap;gap:12px;position:relative"><a class="btn" href="#contact">Book a discovery call</a><a class="btn ghost" href="#how-it-works">See how it works</a></div>
+</div>
+</div>
+</section>
+</main>
+<main data-page="services" data-title="Services" hidden>
+<section class="phero"><div class="wrap"><p class="label">Services</p><h1>Everything that pulls you away from the work only you can do.</h1><p class="sub" style="margin:0;max-width:680px">A dedicated Executive Assistant for founders in the UK, USA and Canada, handling the admin so you can focus on growth.</p></div></section>
+<section id="s-services" style="padding-top:24px">
+<div class="wrap">
+<div class="head"><p class="label">What your EA handles</p><h2>Everything that pulls you away from the work only you can do.</h2></div>
+<div class="grid3">
+<div class="card"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><h3>Calendar and scheduling</h3><p>Your diary protected and meetings booked across time zones.</p></div>
+<div class="card"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><h3>Inbox and communication</h3><p>Triage, drafted replies and follow ups. You only see what needs you.</p></div>
+<div class="card"><span class="ic"><svg viewBox="0 0 24 24"><path d="M2 16l20-8-6 12-3-5-5-2z"/></svg></span><h3>Travel and logistics</h3><p>Flights, hotels and itineraries sorted before you ask.</p></div>
+<div class="card"><span class="ic"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h7"/></svg></span><h3>Meetings and documents</h3><p>Agendas, notes, actions and decks prepared and filed.</p></div>
+<div class="card"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/></svg></span><h3>Expenses and admin</h3><p>Receipts, invoices and reimbursements handled every month.</p></div>
+<div class="card"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg></span><h3>Projects and follow through</h3><p>Loose ends tracked, chased and closed.</p></div>
+</div>
+</div>
+</section>
+
+
+<section style="padding-top:0">
+<div class="wrap ceo">
+<div style="display:flex;flex-direction:column;gap:16px">
+<p class="label">For founders and CEOs</p>
+<h2>More than admin. A right hand for the person running the business.</h2>
+<p class="sub" style="margin:0;font-size:18px;color:var(--muted)">Founders don't just need emails answered. They need someone who knows what matters this week and protects their time around it.</p>
+</div>
+<ul>
+<li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Diaries managed across time zones, from investors and board members to clients</li>
+<li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Communication with investors, partners and customers, in your voice</li>
+<li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Confidential information handled with care, from contracts to payroll</li>
+<li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Board packs, investor updates and meeting follow through</li>
+<li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Personal admin too, if you want it, like appointments and family travel</li>
+</ul>
+</div>
+</section>
+
+</main>
+<main data-page="roles" data-title="Roles" hidden>
+<section class="phero pat"><div class="wrap"><p class="label">Roles</p><h1>Find the right level for your business.</h1><p class="sub" style="margin:0;max-width:680px">Administrative Assistant, Executive Assistant or Senior Executive Assistant. One all in monthly fee for each.</p></div></section>
+<section id="pricing" style="background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+<div class="wrap">
+<div class="pricenote">
+<div style="display:flex;flex-direction:column;gap:14px"><p class="label">Choose your level</p><h2>Three levels. One all in monthly fee.</h2></div>
+<p>Pick the level that fits the role. Your fee covers salary, payroll, tax, legal, equipment, IT support and account management. We'll give you a tailored quote on your discovery call.</p>
+</div>
+<div class="grid3">
+<div class="tier"><div class="tiertop"><img class="bic" src="icons/steps.png" alt=""><svg class="lvl" viewBox="0 0 48 20" aria-hidden="true"><path d="M2 1A9 9 0 0 1 2 19Z" fill="#4F1015"/><path d="M15 1A9 9 0 0 1 15 19Z" fill="#E2D6D0"/><path d="M28 1A9 9 0 0 1 28 19Z" fill="#E2D6D0"/></svg></div><span class="yrs">0 TO 2 YEARS EXPERIENCE</span><h3 style="font-size:26px">Administrative Assistant</h3><p style="margin:0;color:var(--muted)">For founders who need reliable everyday support.</p><ul><li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Inbox, diary and bookings</li><li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Documents and data entry</li><li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Expenses and invoices</li></ul><a class="btn ghost" href="#contact">Get a tailored quote</a></div>
+<div class="tier feat"><span class="badge">MOST POPULAR</span><div class="tiertop"><img class="bic" src="icons/swirl.png" alt=""><svg class="lvl" viewBox="0 0 48 20" aria-hidden="true"><path d="M2 1A9 9 0 0 1 2 19Z" fill="#4F1015"/><path d="M15 1A9 9 0 0 1 15 19Z" fill="#4F1015"/><path d="M28 1A9 9 0 0 1 28 19Z" fill="#E2D6D0"/></svg></div><span class="yrs">2 TO 5 YEARS EXPERIENCE</span><h3 style="font-size:26px">Executive Assistant</h3><p style="margin:0;color:var(--muted)">For founders ready to hand over the admin for good.</p><ul><li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Everything in Administrative Assistant</li><li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Travel, meetings and follow ups</li><li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Investor and client communication</li></ul><a class="btn" href="#contact">Get a tailored quote</a></div>
+<div class="tier"><div class="tiertop"><img class="bic" src="icons/chev.png" alt=""><svg class="lvl" viewBox="0 0 48 20" aria-hidden="true"><path d="M2 1A9 9 0 0 1 2 19Z" fill="#4F1015"/><path d="M15 1A9 9 0 0 1 15 19Z" fill="#4F1015"/><path d="M28 1A9 9 0 0 1 28 19Z" fill="#4F1015"/></svg></div><span class="yrs">5 TO 10 YEARS EXPERIENCE</span><h3 style="font-size:26px">Senior Executive Assistant</h3><p style="margin:0;color:var(--muted)">For founders who need a right hand, not just support.</p><ul><li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Everything in Executive Assistant</li><li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Projects, research and reporting</li><li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Automation with Zapier, Make and AI tools</li><li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Board and stakeholder liaison</li></ul><a class="btn ghost" href="#contact">Get a tailored quote</a></div>
+</div>
+<div class="incl"><p class="label" style="margin-right:8px">Every level includes</p><span><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>1 business day response</span><span><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Office set up and equipment</span><span><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>IT support</span><span><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Payroll, tax and legal</span><span><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Support for in scope queries</span><span><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Free replacement guarantee</span></div>
+<p style="margin:20px 0 0;color:var(--muted)">Not sure which level you need? <a href="#contact">We'll help you choose on your discovery call.</a></p>
+</div>
+</section>
+
+</main>
+<main data-page="how-it-works" data-title="How it works" hidden>
+<section class="phero"><div class="wrap"><p class="label">How it works</p><h1>Three steps. We do the heavy lifting.</h1><p class="sub" style="margin:0;max-width:680px">From discovery call to your EA&#39;s first day, and the platform and vetting behind every placement.</p></div></section>
+<section id="how" style="padding-top:24px">
+<div class="wrap">
+<div class="head"><p class="label">How it works</p><h2>Three steps. We do the heavy lifting.</h2></div>
+<div class="grid3">
+<div class="card step"><b>01</b><h3>Tell us what you need</h3><p>A discovery call to understand your needs and where your time is going.</p></div>
+<div class="card step"><b>02</b><h3>Meet your match</h3><p>Shortlisted through our skills assessment and scoring. We discuss our proposed solution, you interview and you choose.</p></div>
+<div class="card step"><b>03</b><h3>Start working together</h3><p>We onboard your EA, then put our 90 day plan into action to get you up and running.</p></div>
+</div>
+<div class="card" style="margin-top:18px;background:#fff"><h3>One hiring path. Fully managed.</h3><p>Your EA is a WER2WORK employee in South Africa. We handle payroll, tax, HR, equipment and IT, so you get dedicated support without setting anything up overseas.</p></div>
+</div>
+</section>
+
+<section class="platform" id="platform">
+<div class="wrap">
+<div class="head"><p class="label">The platform</p><h2>Not just a great assistant. A system behind every placement.</h2><p class="sub" style="margin:0;font-size:18px;color:var(--muted)">Most outsourcing goes quiet after the hire. Ours doesn't.</p></div>
+<div class="flow" aria-label="How the platform works">
+<div class="node"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></span><code>STEP 01</code><strong>Match</strong></div>
+<div class="node"><span class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span><code>STEP 02</code><strong>Onboard</strong></div>
+<div class="node"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 11l2 2 4-4"/></svg></span><code>STEP 03</code><strong>Manage</strong></div>
+<div class="node"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></span><code>STEP 04</code><strong>Time back</strong></div>
+</div>
+<div class="grid4">
+<div class="card" style="background:#fff"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></span><h3>Skills based matching</h3><p>Candidates are scored on structured assessments before you see a profile.</p></div>
+<div class="card" style="background:#fff"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l2.5 5.5L20 11l-5.5 2.5L12 19l-2.5-5.5L4 11l5.5-2.5z"/></svg></span><h3>AI trained assistants</h3><p>Your EA drafts, researches and summarises with AI tools, so more gets done.</p></div>
+<div class="card" style="background:#fff"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><h3>Dedicated account manager</h3><p>Regular check ins with you and your EA, so small issues never become big ones.</p></div>
+<div class="card" style="background:#fff"><span class="ic"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span><h3>Secure by default</h3><p>GDPR and POPIA aware processes, managed devices and controlled access.</p></div>
+</div>
+
+<div class="dash">
+<div style="display:flex;flex-direction:column;gap:14px">
+<p class="label">Your first 90 days</p>
+<h3 style="font-size:32px;line-height:1.15">A clear plan from day one.</h3>
+<p style="margin:0;color:var(--muted)">Every placement starts with a 90 day plan. You know exactly what gets handed over and when, and your account manager checks in along the way. By day 90, your EA is running the work you used to carry.</p>
+<a class="btn" href="#contact" style="align-self:flex-start">Book a discovery call</a>
+</div>
+<div class="screen plan90">
+<div class="ph"><span class="pd">DAYS 1 TO 30</span><b>Settle in</b><p>Your EA learns how you work and takes over your inbox and diary.</p><i><em style="width:33%"></em></i></div>
+<div class="ph"><span class="pd">DAYS 31 TO 60</span><b>Take over</b><p>Travel, meetings, expenses and follow ups move off your plate.</p><i><em style="width:66%"></em></i></div>
+<div class="ph"><span class="pd">DAYS 61 TO 90</span><b>Run with it</b><p>Projects, research and smarter ways of working. We review progress with you.</p><i><em style="width:100%"></em></i></div>
+<div class="goal"><span>The goal</span><b>Up to 32 hours a week back</b></div>
+</div>
+</div>
+
+<div class="tools">
+<p class="label" style="margin:0 12px 0 0;color:var(--muted)">Works in the tools you use</p>
+<span>Google Workspace</span><span>Microsoft 365</span><span>Slack</span><span>Notion</span><span>HubSpot</span><span>Zoom</span><span>ChatGPT</span><span>Claude</span><span>Microsoft Teams</span><span>Calendly</span><span>Canva</span><span>Trello</span><span>Asana</span><span>Monday.com</span><span>Airtable</span><span>Dropbox</span><span>DocuSign</span><span>Xero</span><span>QuickBooks</span><span>Dext</span><span>Expensify</span><span>Zapier</span><span>Make</span><span>Gemini</span><span>Microsoft Copilot</span><span>LinkedIn</span><span>WhatsApp Business</span>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap two">
+<div>
+<p class="label">How we vet</p>
+<h2 style="margin-top:14px">Most applicants don't make it. That's the point.</h2>
+<div class="vet">
+<div><span>01</span>Background checks</div>
+<div><span>02</span>Skills assessment</div>
+<div><span>03</span>Written communication test</div>
+<div><span>04</span>AI tools test</div>
+<div><span>05</span>Culture and values interview</div>
+</div>
+<p style="color:var(--maroon);font-family:'Playfair Display',serif;font-weight:700;font-size:22px;margin:18px 0 0">Only the top 5% of applicants become WER2WORK EAs.</p>
+</div>
+</div>
+</section>
+
+<section style="padding-top:0">
+<div class="wrap">
+<div class="head"><p class="label">What we look for</p><h2>What every WER2WORK EA brings.</h2></div>
+<div class="grid3">
+<div class="card"><h3>Proven experience</h3><p>The right years for their level, from 0 to 2 for Administrative Assistants up to 5 to 10 for Senior EAs.</p></div>
+<div class="card"><h3>Discretion</h3><p>Trusted with confidential information, from investor updates to payroll.</p></div>
+<div class="card"><h3>Tool fluency</h3><p>Confident in Google Workspace, Microsoft 365, calendar tools and AI assistants.</p></div>
+<div class="card"><h3>Excellent English</h3><p>Clear, professional writing and speaking for UK and North American businesses.</p></div>
+<div class="card"><h3>Your hours</h3><p>Available for the business hours of the UK, US or Canada.</p></div>
+<div class="card"><h3>Good judgment</h3><p>Sets priorities, spots problems early and gets on with it without being chased.</p></div>
+</div>
+</div>
+</section>
+
+</main>
+<main data-page="where-we-work" data-title="Where we work" hidden>
+<section class="phero pat pink"><div class="wrap"><p class="label">Where we work</p><h1>Built for founders in the UK, USA and Canada.</h1><p class="sub" style="margin:0;max-width:680px">Your EA lives in South Africa and works your business hours, wherever you are.</p></div></section>
+<section id="countries" style="padding-top:24px">
+<div class="wrap">
+<div class="head"><p class="label">Where we work</p><h2>Built for founders in the UK, USA and Canada.</h2><p class="sub" style="margin:0;font-size:18px;color:var(--muted)">Your EA lives in South Africa and works your business hours, wherever you're based.</p></div>
+<div class="grid3">
+<div class="country"><div class="top"><svg viewBox="0 0 60 30" aria-hidden="true"><rect width="60" height="30" fill="#012169"/><path d="M0 0L60 30M60 0L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0L60 30M60 0L0 30" stroke="#C8102E" stroke-width="2"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="6"/></svg><h3>United Kingdom</h3></div><small>1 TO 2 HOURS AHEAD OF YOU</small><p>The same working day as you. Your EA is online when you start and still there when you finish.</p><p>London, Manchester, Leeds, Liverpool, Glasgow, Edinburgh and beyond. Billed in pounds sterling.</p></div>
+<div class="country"><div class="top"><svg viewBox="0 0 60 30" aria-hidden="true"><rect width="60" height="30" fill="#fff"/><rect y="0.00" width="60" height="2.31" fill="#B22234"/><rect y="4.62" width="60" height="2.31" fill="#B22234"/><rect y="9.23" width="60" height="2.31" fill="#B22234"/><rect y="13.85" width="60" height="2.31" fill="#B22234"/><rect y="18.46" width="60" height="2.31" fill="#B22234"/><rect y="23.08" width="60" height="2.31" fill="#B22234"/><rect y="27.69" width="60" height="2.31" fill="#B22234"/><rect width="26" height="16.15" fill="#3C3B6E"/></svg><h3>United States</h3></div><small>EAST COAST HOURS</small><p>Your EA works a shifted day that matches yours, so your mornings start with the admin already moving.</p><p>New York and founders across the East Coast.</p></div>
+<div class="country"><div class="top"><svg viewBox="0 0 60 30" aria-hidden="true"><rect width="60" height="30" fill="#fff"/><rect width="15" height="30" fill="#D52B1E"/><rect x="45" width="15" height="30" fill="#D52B1E"/><path d="M30 5l2 4 3-1-1 5 4-3 1 2 3-1-2 5 2 1-6 2 1 3-5-1v5h-2v-5l-5 1 1-3-6-2 2-1-2-5 3 1 1-2 4 3-1-5 3 1z" fill="#D52B1E"/></svg><h3>Canada</h3></div><small>EASTERN TIME HOURS</small><p>Your EA works a shifted day that covers Eastern time, so nothing waits for tomorrow.</p><p>Toronto, Ottawa, Montreal and beyond.</p></div>
+</div>
+</div>
+</section>
+
+<section id="why" style="padding-top:0">
+<div class="wrap why">
+<div style="display:flex;flex-direction:column;gap:18px">
+<p class="label">Why South Africa</p>
+<h2>World class talent, working your day.</h2>
+<p class="sub" style="margin:0;font-size:18px;color:var(--muted)">South Africa gives you skilled, English speaking professionals in a time zone that fits the UK, USA and Canada. People who show up, take ownership and care about getting it right.</p>
+<div class="grid2" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:6px">
+<div class="card" style="padding:20px"><h3 style="font-size:18px">Works your hours</h3><p>One to two hours ahead of London, with afternoons that cover mornings in New York and Toronto.</p></div>
+<div class="card" style="padding:20px"><h3 style="font-size:18px">Business English</h3><p>English is the language of South African business, so there's no gap in how you communicate.</p></div>
+<div class="card" style="padding:20px"><h3 style="font-size:18px">Brilliant and hardworking</h3><p>Sharp, qualified professionals who bring energy, ownership and high standards to your business.</p></div>
+<div class="card" style="padding:20px"><h3 style="font-size:18px">A heart to serve</h3><p>Our EAs take your vision personally and look after your business like it's their own.</p></div>
+</div>
+</div>
+<div class="clocks" aria-label="Your EA works your hours">
+<p class="label" style="margin-bottom:6px">Working your hours</p>
+<h3 style="font-family:'Plus Jakarta Sans',sans-serif;font-size:22px;color:var(--ink);margin:6px 0 4px">When you start at 9am, your EA is already online.</h3>
+<p style="margin:0 0 10px;color:var(--muted);font-size:15px">Your EA works a day that matches yours, wherever you are.</p>
+<div class="clock"><span class="city"><b>London</b><small>YOUR TIME</small></span><time>09:00</time><span class="on"><i></i>EA online</span></div>
+<div class="clock"><span class="city"><b>New York</b><small>YOUR TIME</small></span><time>09:00</time><span class="on"><i></i>EA online</span></div>
+<div class="clock"><span class="city"><b>Toronto</b><small>YOUR TIME</small></span><time>09:00</time><span class="on"><i></i>EA online</span></div>
+<div class="clock home"><span class="city"><b>Your EA</b><small>BASED IN JOHANNESBURG</small></span><span class="on" style="margin-left:auto"><i></i>Works your hours</span></div>
+</div>
+</div>
+</section>
+
+</main>
+<main data-page="about" data-title="About us" hidden>
+<section class="phero pat alt"><div class="wrap"><p class="label">About us</p><h1>Built by a founder, for founders.</h1><p class="sub" style="margin:0;max-width:680px">WER2WORK Virtually connects founders in the UK, USA and Canada with brilliant Executive Assistants from South Africa, and manages everything in between.</p></div></section>
+<section style="padding-top:24px">
+<div class="wrap two">
+<div style="display:flex;flex-direction:column;gap:16px">
+<p class="label">Our story</p>
+<h2>Founders are stretched thin. We fix that.</h2>
+</div>
+<div style="display:flex;flex-direction:column;gap:16px;font-size:18px;color:var(--muted)">
+<p style="margin:0">Founders spend too much of their week on work that pulls them away from growing the business, and South Africa is full of sharp, hardworking professionals ready to do great work on an international stage.</p>
+<p style="margin:0">We bring the two together, to a global standard. We don't place an assistant and disappear. We employ, train and support every EA, and stay close to every founder we work with.</p>
+</div>
+</div>
+</section>
+<section style="padding-top:0">
+<div class="wrap">
+<div class="grid3 mvp">
+<div class="card"><p class="label">Mission</p><h3 style="font-size:24px">Save founders time so they can focus on growing their business.</h3></div>
+<div class="card"><p class="label">Vision</p><h3 style="font-size:24px">To be the global choice for founders looking for time saving solutions.</h3></div>
+<div class="card"><p class="label">What we do</p><p style="margin:0;font-size:16.5px;line-height:1.7;color:#3E3632">At WER2WORK, we empower executives and entrepreneurs by handling daily tasks, ensuring smooth operations, and freeing up your time to innovate and grow your business. We carefully select top talent, proactive, hardworking and efficient, in a competitive market. This ensures we provide meticulous support tailored to your needs, optimising productivity and fuelling strategic innovation.</p></div>
+</div>
+</div>
+</section>
+<section style="padding-top:0">
+<div class="wrap">
+<div class="head"><p class="label">Our values</p><h2>We cultivate an environment of excellence.</h2></div>
+<div class="vgrid"><div><img class="bic" src="icons/s.png" alt=""><h3>Excellence Without Compromise</h3><p>We bring our best to everything we do, delivering exceptional results every time.</p></div><div><img class="bic" src="icons/star.png" alt=""><h3>We Own the Outcome</h3><p>We take responsibility, act with purpose, and follow through.</p></div><div><img class="bic" src="icons/swirl.png" alt=""><h3>Time is Sacred</h3><p>We respect time, ours, our clients’, and our team’s and use it wisely.</p></div><div><img class="bic" src="icons/steps.png" alt=""><h3>Growth is Our Mindset</h3><p>We learn, adapt, and improve continuously, as individuals and as a team.</p></div><div><img class="bic" src="icons/clover.png" alt=""><h3>Powered by People</h3><p>Our people are our strength. We nurture talent and celebrate achievement.</p></div><div><img class="bic" src="icons/chev.png" alt=""><h3>Global Standard, African Pride</h3><p>We deliver world class work while proudly building from Africa.</p></div></div>
+</div>
+</section>
+<section style="padding-top:96px">
+<div class="wrap">
+<div class="founder">
+<img class="fphoto" src="wethu-about.jpg" alt="Wethu Gumede, Founder and CEO of WER2WORK">
+<div style="display:flex;flex-direction:column;gap:16px">
+<p class="label">Meet the founder</p>
+<h2>Built by a founder, for founders.</h2>
+<p class="sub" style="margin:0;font-size:18px">I started WER2WORK because founders deserve support they can trust, and South Africa is full of brilliant, hardworking people ready to deliver it. We bring the two together, to a global standard.</p>
+<p style="margin:0"><b style="font-family:'Playfair Display',serif;font-size:20px;color:var(--maroon)">Wethu Gumede</b><br><span style="color:var(--muted);font-size:14px">Founder and CEO, WER2WORK Virtually</span></p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="hs" id="team" hidden>
+<div class="wrap">
+<div class="center"><h2 class="ds">Meet the team</h2><p class="lead">The people behind every WER2WORK placement.</p></div>
+<div class="tgrid">
+<!-- TEAM MEMBER: copy one .tcard block to add a person -->
+<div class="tcard">
+<img src="wethu-about.jpg" alt="Wethu Gumede">
+<div><h3 class="ds">Wethu Gumede</h3><p class="role">Founder and CEO</p><p>Leads client partnerships and makes sure every placement meets a global standard.</p></div>
+</div>
+<div class="tcard">
+<div class="tph" aria-hidden="true"><span>+</span></div>
+<div><h3 class="ds">[Team member name]</h3><p class="role">[Role]</p><p>[A line about what they do for founders.]</p></div>
+</div>
+<div class="tcard">
+<div class="tph" aria-hidden="true"><span>+</span></div>
+<div><h3 class="ds">[Team member name]</h3><p class="role">[Role]</p><p>[A line about what they do for founders.]</p></div>
+</div>
+</div>
+</div>
+</section>
+<div style="height:96px"></div><section class="ubuntu" aria-label="Our values" style="padding:0">
+<div class="inner">
+<p class="label">Ubuntu &middot; How we work</p>
+<q lang="zu">Umuntu ngumuntu ngabantu.</q>
+<p class="tr">"A person is a person through other people."</p>
+<p class="body">It's the South African spirit behind every WER2WORK EA. Brilliant, hardworking and driven by a heart to serve. We don't just support your business, we take your vision as our own.</p>
+</div>
+</section>
+
+<div style="height:96px"></div></main>
+<main data-page="faq" data-title="FAQ" hidden>
+<section class="phero"><div class="wrap"><p class="label">FAQ</p><h1>Questions founders ask.</h1><p class="sub" style="margin:0;max-width:680px">Everything you need to know before your discovery call.</p></div></section>
+<section id="s-faq" style="padding-top:24px">
+<div class="wrap" style="max-width:900px">
+<div class="head" style="margin-bottom:20px"><p class="label">FAQ</p><h2>Questions founders ask</h2></div>
+<details><summary>What does an Executive Assistant do for a founder?<span aria-hidden="true">+</span></summary><p>They take over your diary, inbox, travel, meeting prep, expenses and follow ups, so your time goes on the work only you can do.</p></details>
+<details><summary>Which countries do you work with?<span aria-hidden="true">+</span></summary><p>We support founders in the United Kingdom, the United States and Canada.</p></details>
+<details><summary>Will my EA work my hours?<span aria-hidden="true">+</span></summary><p>Yes. Your EA works your business hours, whether you're in London, Manchester, New York or Toronto.</p></details>
+<details><summary>Can my EA help with personal tasks?<span aria-hidden="true">+</span></summary><p>Yes, if you want them to. Personal appointments, family travel and household admin can be part of the role.</p></details>
+<details><summary>Who employs the EA?<span aria-hidden="true">+</span></summary><p>We do. Payroll, tax, HR, equipment and subscriptions are all on us. You don't need to set up anything in South Africa.</p></details>
+<details><summary>How is pricing worked out?<span aria-hidden="true">+</span></summary><p>It depends on the level of EA and the scope of the role. You pay one all in monthly fee, and UK founders are billed in pounds. You get a tailored quote on your discovery call.</p></details>
+<details><summary>Is there a long contract?<span aria-hidden="true">+</span></summary><p>No. Our contracts are month to month.</p></details>
+<details><summary>How do you keep my data safe?<span aria-hidden="true">+</span></summary><p>[Your GDPR and POPIA approach, devices and access controls.]</p></details>
+<details><summary>What if it doesn't work out?<span aria-hidden="true">+</span></summary><p>We replace your EA at no extra cost.</p></details>
+</div>
+</section>
+
+</main>
+<main data-page="contact" data-title="Contact" hidden>
+<section class="phero pat pink alt2"><div class="wrap"><p class="label">Contact us</p><h1>Let's talk about your week.</h1><p class="sub" style="margin:0;max-width:680px">Book a 45 minute discovery call, or get in touch directly.</p></div></section>
+<section style="padding-top:24px">
+<div class="wrap">
+<div class="grid2c">
+<div class="card"><h3>Email</h3><p><a href="mailto:admin@wer2work.com">admin@wer2work.com</a></p></div>
+<div class="card"><h3>Discovery call</h3><p>45 minutes. We map where your time goes and show you what to hand over first.</p></div>
+</div>
+</div>
+</section>
+</main>
+<main data-page="apply" data-title="Apply as an EA" hidden>
+<section class="phero"><div class="wrap"><p class="label">Careers</p><h1>Work with founders in the UK, USA and Canada.</h1><p class="sub" style="margin:0;max-width:680px">Join WER2WORK as an Executive Assistant. Full time, from home in South Africa, supporting ambitious founders around the world.</p><div style="display:flex;flex-wrap:wrap;gap:12px"><a class="btn" href="#apply" onclick="document.getElementById('apply-how').scrollIntoView({behavior:'smooth'});return false;">How to apply</a></div></div></section>
+<section style="padding-top:24px">
+<div class="wrap">
+<div class="head"><p class="label">Why join us</p><h2>What you get as a WER2WORK EA.</h2></div>
+<div class="grid3">
+<div class="card"><h3>A proper salary</h3><p>A fair monthly salary as a full time WER2WORK employee, not a freelance gig.</p></div>
+<div class="card"><h3>Your office set up</h3><p>We provide your equipment and the subscriptions you need to do great work.</p></div>
+<div class="card"><h3>International experience</h3><p>Work directly with founders in the UK, USA and Canada and grow with their business.</p></div>
+<div class="card"><h3>AI and tools training</h3><p>Learn the latest AI tools and ways of working, and keep getting better.</p></div>
+<div class="card"><h3>Real support</h3><p>Regular check ins and a team behind you. You're never on your own.</p></div>
+<div class="card"><h3>Room to grow</h3><p>Move from Administrative Assistant to Executive Assistant to Senior EA.</p></div>
+</div>
+</div>
+</section>
+<section id="apply-how" style="padding-top:0">
+<div class="wrap">
+<div class="head"><p class="label">How to apply</p><h2>Four steps to joining the team.</h2></div>
+<div class="grid4">
+<div class="card step"><b>01</b><h3>Send your CV</h3><p>Email your CV and a short note about yourself.</p></div>
+<div class="card step"><b>02</b><h3>Take our assessment</h3><p>About an hour online. A day in the life of a founder's EA.</p></div>
+<div class="card step"><b>03</b><h3>Interview</h3><p>A short video call with our team.</p></div>
+<div class="card step"><b>04</b><h3>Checks and placement</h3><p>References and background checks, then we match you with a founder.</p></div>
+</div>
+<div class="card" style="margin-top:24px;background:var(--pink);border:0">
+<h3 style="font-size:22px">Ready to apply?</h3>
+<p style="color:#4E4540">Email your CV to <a href="mailto:admin@wer2work.com?subject=EA%20application">admin@wer2work.com</a> with "EA application" in the subject line. Tell us which level you're applying for: Administrative Assistant, Executive Assistant or Senior Executive Assistant.</p>
+</div>
+</div>
+</section>
+</main>
+<section id="book" style="padding-top:0">
+<div class="wrap">
+<div class="cta">
+<svg class="swoosh-cta" viewBox="0 0 1000 500" preserveAspectRatio="none" aria-hidden="true"><path d="M-40 520 C 80 220, 300 60, 620 90 C 820 110, 960 220, 1060 330" fill="none" stroke="#651820" stroke-width="80" stroke-linecap="round"/></svg>
+<div style="display:flex;flex-direction:column;gap:16px">
+<p class="italic">Global Standard. African Excellence.</p>
+<h2>We found your next hire. You're welcome.</h2>
+<p class="label" style="margin:0">Book a discovery call</p>
+<p style="margin:0">A 45 minute call. Tell us about the work, the tools you use and your hours, and we'll show you what to hand over first.</p>
+<p style="margin:0;font-size:15px">admin@wer2work.com</p>
+</div>
+<form onsubmit="return false">
+<span class="label">Step 1 of 3</span>
+<label for="role">What do you need help with?</label>
+<select id="role"><option>Administrative Assistant</option><option>Executive Assistant</option><option>Senior Executive Assistant</option><option>Not sure yet</option></select>
+<label for="loc">Where is your business based?</label>
+<select id="loc"><option>United Kingdom</option><option>United States</option><option>Canada</option></select>
+<label for="email">Work email</label>
+<input id="email" type="email">
+<button type="submit">Continue</button>
+</form>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="wrap">
+<div style="display:flex;gap:16px;align-items:center"><img class="logoimg" src="logo.png" alt="" width="64" height="64"><div><b class="serif" style="color:var(--maroon);font-size:18px">WER2WORK Virtually</b><br><i style="font-family:'Source Serif 4',serif">Global Standard. African Excellence.</i></div></div>
+<div class="flinks"><a href="#apply">Apply as an EA</a><a href="#services">Services</a><a href="#roles">Roles</a><a href="#how-it-works">How it works</a><a href="#where-we-work">Where we work</a><a href="#about">About us</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
+<div><a href="mailto:admin@wer2work.com">admin@wer2work.com</a><br>+27 76 254 5505</div>
+<div>Serving founders in the UK, USA and Canada<br>Proudly South African<br>Lizwilethu Trading (Pty) Ltd<br>B-BBEE Level 1<br>© 2026 WER2WORK Virtually</div>
+</div>
+</footer>
+
+<script>
+(function(){function tick(){document.querySelectorAll('time[data-tz]').forEach(function(t){try{t.textContent=new Date().toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',timeZone:t.getAttribute('data-tz')})}catch(e){}})}tick();setInterval(tick,15000)})();
+</script>
+<script>
+(function(){var pages=[].slice.call(document.querySelectorAll('main[data-page]'));
+function show(){var h=location.hash.replace('#','');var ok=pages.some(function(p){return p.dataset.page===h});if(!ok)h='home';
+pages.forEach(function(p){p.hidden=p.dataset.page!==h});
+document.querySelectorAll('nav a').forEach(function(a){if(a.getAttribute('href')==='#'+h)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+var cur=pages.filter(function(p){return p.dataset.page===h})[0];var bk=document.getElementById('book');if(bk)bk.hidden=(h==='apply');document.title=(h==='home'?'WER2WORK Virtually':cur.dataset.title+' | WER2WORK Virtually');window.scrollTo(0,0)}
+window.addEventListener('hashchange',show);show()})();
+</script>
+</body>
+</html>
