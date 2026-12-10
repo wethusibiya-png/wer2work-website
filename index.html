@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>WER2WORK Website Preview</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500&family=Source+Serif+4:ital,wght@0,400;0,500;1,400&family=Montserrat:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{--cream:#F4EFE3;--paper:#FBF8F1;--maroon:#4F1015;--maroon2:#6B1A21;--khaki:#D6CFA3;--ink:#2A1A1A;--muted:#5E4E48;--line:#E4DCCB}
@@ -496,21 +497,58 @@ h2.ds em{font-style:italic}
 .slog mark{background:none;color:inherit;position:relative;z-index:0;white-space:nowrap}
 .slog mark:after{content:"";position:absolute;z-index:-1;left:-.06em;right:-.06em;top:.18em;bottom:.02em;background:var(--hl);border-radius:.14em;transform:rotate(-.6deg);opacity:.9}
 .slog p{font-family:'Caveat',cursive!important;font-style:normal!important;font-weight:600!important;font-size:34px!important;line-height:1.2!important}
+/* ===== polish pass ===== */
+:root{--cream:#FBF7EF;--pinkline:#F1DCD1}
+body{font-family:Inter,system-ui,sans-serif}
+h1,h2,h3,.ds,.hero h1,.phero h1,.slogan h2,.cta h2,.ubuntu q,summary,.stat b,.big,.trio b{font-family:'Playfair Display',Georgia,serif!important;font-weight:500!important;letter-spacing:-.02em!important;text-transform:none!important}
+h1,h2,.ds,.phero h1,.hero h1{color:var(--maroon)}
+h2{font-size:clamp(34px,4vw,54px)!important;line-height:1.1!important}
+.hero h1{font-size:clamp(52px,6.4vw,86px)!important;line-height:1.02!important}
+h3,.card h3,.tier h3,.country h3,.hgrid h3,.vgrid h3,.pcard h3.ds,.rcard h3.ds,.bcard h3.ds,.duo h3.ds{color:var(--maroon)!important}
+.card h3,.hgrid h3,.vgrid h3,.country h3{font-size:24px!important}
+.qgrid b,.fcard b,.ccard h3{font-family:'Playfair Display',Georgia,serif!important;font-weight:500!important;color:var(--maroon)!important}
+.qgrid b{font-size:28px!important}.fcard b{font-size:21px!important}
+nav a,.btn,.label,.tag,.badge,.yrs,.pd,.node code,.float .t,.flagrow small,.clock .city small,.more,.cchip,.tools span,.on,.pill2,.goal span{font-family:Inter,system-ui,sans-serif!important;letter-spacing:0!important}
+.tag,.flagrow small,.yrs,.pd,.node code,.clock .city small,.float .t{text-transform:none!important;font-weight:600!important;font-size:13px!important}
+.stat b{font-size:40px!important;color:var(--maroon)!important}
+.clock time{font-family:'Playfair Display',Georgia,serif!important;font-size:28px!important}
+.stat,.stat:nth-child(n){background:var(--cream)!important;border:1px solid var(--line)!important}
+.ic,.grid3 .card .ic,.grid4 .card .ic{background:var(--blush)!important}
+#benefits .card,#benefits .card:nth-child(n){background:#fff!important;border:1px solid var(--line)!important}
+.country,.country:nth-child(n){background:var(--cream)!important;border:1px solid var(--line)!important}
+.mvp .card,.mvp .card:nth-child(n){background:var(--cream)!important;border:1px solid var(--line)!important}
+.bcard .pill2{background:var(--blush)!important;color:var(--maroon)!important}
+.step b,.badge,.label{background:var(--blush)!important}
+.sandbg,.blushbg,.platform,#pricing,.ubuntu,.founder{background:var(--cream)!important}
+.fi{background:var(--cream)!important;width:56px!important;height:56px!important}
+.qi{background:var(--cream)!important}
+.bic.sm{height:40px;width:auto;max-width:64px;object-fit:contain;display:block}
+.fi .bic.sm,.qi .bic.sm{height:30px;max-width:40px}
+.cchip{border:0!important;background:transparent!important;padding:4px 10px 4px 0!important;box-shadow:none!important}
+.cchip svg{width:26px!important;height:16px!important}
+.flagrow{gap:6px 14px!important}
+.float.f3{right:4%!important;top:10%!important}
+.hs{padding:104px 0!important}
+.head{margin-bottom:48px!important}
+#s-faq details{max-width:900px}
+.save{background:var(--cream);border:1px solid var(--line);border-radius:16px;padding:18px 22px;font-size:19px!important;color:var(--ink)}.save b{font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:30px;color:var(--maroon);display:block;margin-bottom:4px}
+*{font-variant-numeric:lining-nums}
+.wordmark{font-family:Jost,'Montserrat',sans-serif!important;font-weight:500;letter-spacing:.32em;color:var(--maroon);font-size:18px;display:inline-block;margin-bottom:6px}.wordmark span{font-size:12px;letter-spacing:.28em;font-weight:400;margin-left:4px}
+.li{display:inline-flex;align-items:center;gap:10px;color:var(--maroon);font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:10px 18px;background:#fff}.li:hover{background:var(--blush)}.li svg{width:18px;height:18px}
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="wg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E7B3BF"/><stop offset="1" stop-color="#D3AE94"/></linearGradient></defs></svg>
 
 <header>
-<div class="sa-strip" aria-hidden="true"><i style="background:#007A4D"></i><i style="background:#FFB81C"></i><i style="background:#000"></i><i style="background:#fff"></i><i style="background:#E03C31"></i><i style="background:#001489"></i></div>
 <div class="nav wrap">
-<a class="logo" href="#home" aria-label="WER2WORK home"><img class="logoimg" src="logo.png" alt="WER2WORK" width="64" height="64"></a>
+<a class="logo" href="#home" aria-label="WER2WORK home"><img class="logoimg" src="logo-maroon.png" alt="WER2WORK" width="64" height="64"></a>
 <nav aria-label="Main">
+<a href="#about">About us</a>
 <a href="#services">Services</a>
 <a href="#roles">Roles</a>
 <a href="#how-it-works">How it works</a>
 <a href="#where-we-work">Where we work</a>
-<a href="#about">About us</a>
 <a href="#faq">FAQ</a>
 </nav>
 <div class="navbtns">
@@ -537,20 +575,12 @@ h2.ds em{font-style:italic}
 <a class="btn" href="#contact">Book a discovery call</a>
 <a class="btn ghost" href="#how-it-works">See how it works</a>
 </div>
-<p class="proud" style="margin:0"><svg width="30" height="20" viewBox="0 0 60 40" aria-hidden="true" style="border-radius:3px;flex:none"><rect width="60" height="40" fill="#001489"/><rect width="60" height="20" fill="#E03C31"/><path d="M-2 -1 L30 20 L62 20 M-2 41 L30 20" stroke="#fff" stroke-width="14" fill="none"/><path d="M-2 -1 L30 20 L62 20 M-2 41 L30 20" stroke="#007A4D" stroke-width="8" fill="none"/><path d="M0 9 L17 20 L0 31 Z" fill="#000" stroke="#FFB81C" stroke-width="3"/></svg><b>Global Standard. African Excellence.</b></p>
 </div>
 
 <div class="photo">
 <svg class="swoosh-hero" viewBox="0 0 600 700" preserveAspectRatio="none" aria-hidden="true" style="overflow:visible"><path d="M70 620 C 40 430, 120 230, 270 150 C 390 90, 500 110, 570 190" fill="none" stroke="#D6CFA3" stroke-width="58" stroke-linecap="round"/></svg>
-<div class="arch-back" aria-hidden="true"></div>
 <div class="arch"><img src="wethu-hero.jpg" alt="Wethu Gumede, founder of WER2WORK" style="transform:none;height:100%;object-fit:cover;object-position:center top"></div>
-<div class="flag">
-<svg width="44" height="30" viewBox="0 0 60 40" aria-hidden="true" style="border-radius:4px;flex:none"><rect width="60" height="40" fill="#001489"/><rect width="60" height="20" fill="#E03C31"/><path d="M-2 -1 L30 20 L62 20 M-2 41 L30 20" stroke="#fff" stroke-width="14" fill="none"/><path d="M-2 -1 L30 20 L62 20 M-2 41 L30 20" stroke="#007A4D" stroke-width="8" fill="none"/><path d="M0 9 L17 20 L0 31 Z" fill="#000" stroke="#FFB81C" stroke-width="3"/></svg>
-<span>SOUTH AFRICAN<br>TALENT</span>
-</div>
 <div class="float f3"><span class="live"></span><span class="t" style="color:var(--ink)">YOUR EA IS ONLINE</span></div>
-<div class="float f1"><span class="t"><span class="spark"><svg viewBox="0 0 24 24"><path d="M12 3l2.5 5.5L20 11l-5.5 2.5L12 19l-2.5-5.5L4 11l5.5-2.5z"/></svg></span>AI ASSIST</span><b>Inbox triaged</b><span style="font-size:13px;color:var(--muted)">6 emails need your reply</span></div>
-<div class="float f2"><span class="t">WEEKLY REPORT</span><div style="display:flex;align-items:flex-end;justify-content:space-between;gap:16px"><b>Ready to view</b><span class="mini" aria-hidden="true"><i style="height:40%"></i><i style="height:65%"></i><i style="height:50%"></i><i style="height:80%"></i><i style="height:100%"></i></span></div></div>
 <div class="band">RECLAIM UP TO 32 HOURS A WEEK</div>
 </div>
 </div>
@@ -591,36 +621,10 @@ h2.ds em{font-style:italic}
 </div>
 </section>
 
-<section class="hs" style="padding-top:110px">
-<div class="wrap">
-<h2 class="ds center" style="display:block;max-width:none">What your <em>Executive Assistant</em> handles</h2>
-<div class="hgrid">
-<div><img class="bic" src="icons/swirl.png" alt=""><h3>Calendar and scheduling</h3><p>Keeps busy diaries in order across UK, US and Canadian time zones, protects your focus time and sorts clashes before they reach you.</p></div>
-<div><img class="bic" src="icons/clover.png" alt=""><h3>Inbox and communication</h3><p>Triages your email, flags what needs you, drafts replies and keeps investors, clients and your team in the loop.</p></div>
-<div><img class="bic" src="icons/chev.png" alt=""><h3>Travel and logistics</h3><p>Books local and international travel and builds itineraries with a plan B ready.</p></div>
-<div><img class="bic" src="icons/s.png" alt=""><h3>Meetings and documents</h3><p>Prepares agendas, briefs, decks and reports, then tracks the actions after every meeting.</p></div>
-<div><img class="bic" src="icons/star.png" alt=""><h3>Expenses and admin</h3><p>Handles receipts, invoices, expense claims and card reconciliations in tools like Xero, Dext or Expensify.</p></div>
-<div><img class="bic" src="icons/steps.png" alt=""><h3>Projects and follow through</h3><p>Tracks deadlines, chases open items and does the research you need before a decision.</p></div>
-</div>
-<p class="center note2"><a class="ul" href="#services">See everything your EA can take on</a></p>
-</div>
-</section>
-<section class="hs" style="padding-top:0">
-<div class="wrap split">
-<div class="col">
-<h2 class="ds">Which role is right for your business?</h2>
-<p class="lead">All three take admin off your plate. The difference is how much of your week they own and how senior the work is. Every role is built for founders in the <a href="#where-we-work">UK, USA and Canada</a>.</p>
-<p class="lead">Compare them side by side: <a class="ul" href="#roles">see all roles and what's included</a>.</p>
-</div>
-<div class="stack">
-<a class="rcard" href="#roles"><h3 class="ds">Administrative Assistant</h3><p>Keeps the everyday running: inbox, diary, bookings, documents and data entry.</p><span class="more">See the role <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-<a class="rcard hot" href="#roles"><h3 class="ds">Executive Assistant</h3><p>Works directly with you: calendar, communication, travel, meetings and follow through.</p><span class="more">See the role <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-<a class="rcard" href="#roles"><h3 class="ds">Senior Executive Assistant</h3><p>Your right hand: projects, research, automation and liaison with your board, clients and partners.</p><span class="more">See the role <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-</div>
-</div>
-</section>
 
-<section class="hs">
+
+
+<section class="hs" style="padding-top:110px">
 <div class="wrap">
 <div class="center"><h2 class="ds">Executive Assistant or Senior Executive Assistant?</h2><p class="lead">Both work closely with you. The difference is how much of your business they take on.</p></div>
 <div class="duo">
@@ -640,6 +644,80 @@ h2.ds em{font-style:italic}
 </div>
 </section>
 
+
+<section class="hs">
+<div class="wrap split">
+<div class="col"><h2 class="ds">What an Executive Assistant costs</h2></div>
+<div class="col lead">
+<p class="save"><b>Up to 40% less than an onshore hire.</b>Salary, tax, pension, recruitment and equipment are all in one monthly fee.</p>
+<p>Your fee is tailored to the role. It comes down to the level of experience you need and the scope of the work.</p>
+<p>An assistant who runs projects and automation is a different hire from one who keeps your inbox, diary and travel in order. That's why we have <a class="ul" href="#roles">three levels</a>.</p>
+<p>Every level is one all in monthly fee that covers salary, payroll, tax, legal, equipment and IT support. UK founders are billed in pounds, and contracts are month to month.</p>
+<p>Tell us about the role and we'll give you a <a class="ul" href="#contact">tailored quote</a>.</p>
+</div>
+</div>
+</section>
+
+
+
+
+
+
+
+
+
+<section class="hs" style="padding-top:0">
+<div class="wrap">
+<h2 class="ds">See how WER2WORK fits your business</h2>
+<p class="lead" style="margin-top:18px">Explore the roles, support and questions most relevant to you.</p>
+<div class="fgrid"><a class="fcard" href="#contact"><span class="fi"><img class="bic sm" src="icons/swirl.png" alt=""></span><b>Solo founders</b><span class="fa" aria-hidden="true">&#8599;</span></a><a class="fcard" href="#roles"><span class="fi"><img class="bic sm" src="icons/chev.png" alt=""></span><b>Startups</b><span class="fa" aria-hidden="true">&#8599;</span></a><a class="fcard" href="#services"><span class="fi"><img class="bic sm" src="icons/steps.png" alt=""></span><b>Small businesses</b><span class="fa" aria-hidden="true">&#8599;</span></a><a class="fcard" href="#roles"><span class="fi"><img class="bic sm" src="icons/s.png" alt=""></span><b>Law firms</b><span class="fa" aria-hidden="true">&#8599;</span></a><a class="fcard" href="#how-it-works"><span class="fi"><img class="bic sm" src="icons/clover.png" alt=""></span><b>Professional services</b><span class="fa" aria-hidden="true">&#8599;</span></a></div>
+</div>
+</section>
+<section class="hs" style="padding-top:0">
+<div class="wrap">
+<div class="band2">
+<div class="wm" aria-hidden="true"><span>W</span><span>W</span></div>
+<h2 class="ds">The right choice depends on how much of your week you want back.</h2>
+<div style="display:flex;flex-wrap:wrap;gap:12px;position:relative"><a class="btn" href="#contact">Book a discovery call</a><a class="btn ghost" href="#how-it-works">See how it works</a></div>
+</div>
+</div>
+</section>
+</main>
+<main data-page="services" data-title="Services" hidden>
+<section class="phero"><div class="wrap"><p class="label">Services</p><h1>Everything that pulls you away from the work only you can do.</h1><p class="sub" style="margin:0;max-width:680px">A dedicated Executive Assistant for founders in the UK, USA and Canada, handling the admin so you can focus on growth.</p></div></section>
+<section class="hs" style="padding-top:40px">
+<div class="wrap">
+<h2 class="ds center" style="display:block;max-width:none">What your <em>Executive Assistant</em> handles</h2>
+<div class="hgrid">
+<div><img class="bic" src="icons/swirl.png" alt=""><h3>Calendar and scheduling</h3><p>Keeps busy diaries in order across UK, US and Canadian time zones, protects your focus time and sorts clashes before they reach you.</p></div>
+<div><img class="bic" src="icons/clover.png" alt=""><h3>Inbox and communication</h3><p>Triages your email, flags what needs you, drafts replies and keeps investors, clients and your team in the loop.</p></div>
+<div><img class="bic" src="icons/chev.png" alt=""><h3>Travel and logistics</h3><p>Books local and international travel and builds itineraries with a plan B ready.</p></div>
+<div><img class="bic" src="icons/s.png" alt=""><h3>Meetings and documents</h3><p>Prepares agendas, briefs, decks and reports, then tracks the actions after every meeting.</p></div>
+<div><img class="bic" src="icons/star.png" alt=""><h3>Expenses and admin</h3><p>Handles receipts, invoices, expense claims and card reconciliations in tools like Xero, Dext or Expensify.</p></div>
+<div><img class="bic" src="icons/steps.png" alt=""><h3>Projects and follow through</h3><p>Tracks deadlines, chases open items and does the research you need before a decision.</p></div>
+</div>
+<p class="center note2"><a class="ul" href="#roles">Compare the roles</a></p>
+</div>
+</section>
+
+
+<section style="padding-top:0">
+<div class="wrap ceo">
+<div style="display:flex;flex-direction:column;gap:16px">
+<p class="label">For founders and CEOs</p>
+<h2>More than admin. A right hand for the person running the business.</h2>
+<p class="sub" style="margin:0;font-size:18px;color:var(--muted)">Founders don't just need emails answered. They need someone who knows what matters this week and protects their time around it.</p>
+</div>
+<ul>
+<li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Diaries managed across time zones, from investors and board members to clients</li>
+<li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Communication with investors, partners and customers, in your voice</li>
+<li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Confidential information handled with care, from contracts to payroll</li>
+<li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Board packs, investor updates and meeting follow through</li>
+<li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Personal admin too, if you want it, like appointments and family travel</li>
+</ul>
+</div>
+</section>
+
 <section class="hs sandbg">
 <div class="wrap">
 <div class="center"><h2 class="ds">Our managed service supports you well beyond the hire.</h2><p class="lead">We handle payroll, tax, HR, equipment and IT, and keep your EA growing through training and regular check ins.</p></div>
@@ -650,15 +728,110 @@ h2.ds em{font-style:italic}
 </div>
 <p class="center note2"><a class="ul" href="#how-it-works">See how it works</a></p>
 </div>
-</section>
-<section class="hs">
+</section><section class="hs">
+<div class="wrap">
+<h2 class="ds">Our EAs deliver excellence</h2>
+<p class="lead" style="margin-top:18px">Every WER2WORK EA is assessed on the qualities founders rely on most.</p>
+<div class="qgrid"><div><span class="qi"><img class="bic sm" src="icons/clover.png" alt=""></span><b>Communication</b></div><div><span class="qi"><img class="bic sm" src="icons/star.png" alt=""></span><b>Problem solving</b></div><div><span class="qi"><img class="bic sm" src="icons/s.png" alt=""></span><b>Reliability</b></div><div><span class="qi"><img class="bic sm" src="icons/chev.png" alt=""></span><b>Productivity</b></div><div><span class="qi"><img class="bic sm" src="icons/steps.png" alt=""></span><b>Collaboration</b></div><div><span class="qi"><img class="bic sm" src="icons/swirl.png" alt=""></span><b>Adaptability</b></div></div>
+</div>
+</section><section class="hs" style="padding-top:0">
+<div class="wrap">
+<div class="center" style="margin-bottom:56px"><h2 class="ds">How WER2WORK compares</h2><p class="lead">The support you get depends on who you hire through.</p></div>
+<div class="cmpwrap"><div class="cmp"><div class="ccol"><div class="ch"><h3 class="ds">Recruiting agencies</h3><p>Help finding a direct hire</p></div><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>Talent search</b><span>A recruiter finds candidates for your opening.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>Candidate assessment</b><span>The agency screens candidates. You interview and choose.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>How you hire</b><span>You employ them directly.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>Payroll and admin</b><span>Your company handles employment, payroll and tax.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>Ongoing support</b><span>Usually ends once the hire is made.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>Your role</b><span>Choose, onboard and manage your hire.</span></div></li></ul></div><div class="ccol hot"><div class="ch"><h3 class="ds">WER2WORK</h3><p>A dedicated EA, fully managed</p></div><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6"/></svg><div><b>Talent search</b><span>We source candidates around your role and how you work.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6"/></svg><div><b>Candidate assessment</b><span>Only the top 5% pass our assessments before you meet them.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6"/></svg><div><b>How you hire</b><span>Full time, fully managed, month to month.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6"/></svg><div><b>Payroll and admin</b><span>We handle payroll, tax, legal, HR, equipment and IT.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6"/></svg><div><b>Ongoing support</b><span>Onboarding, AI training, regular check ins, a dedicated account manager and a replacement guarantee.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6"/></svg><div><b>Your role</b><span>Pick your match and direct their day to day work.</span></div></li></ul></div><div class="ccol"><div class="ch"><h3 class="ds">Freelance platforms</h3><p>A marketplace of freelancers</p></div><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>Talent search</b><span>You browse profiles or post a job.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>Candidate assessment</b><span>You review experience and fit yourself.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>How you hire</b><span>Hourly or project work, often shared with other clients.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>Payroll and admin</b><span>Payment tools vary. You manage the rest.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>Ongoing support</b><span>Platform support only.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>Your role</b><span>Find, brief and manage the freelancer.</span></div></li></ul></div><div class="ccol"><div class="ch"><h3 class="ds">Hiring locally</h3><p>Your own in house hire</p></div><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>Talent search</b><span>You advertise and search yourself.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>Candidate assessment</b><span>You screen and interview every candidate.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>How you hire</b><span>A permanent employee on your payroll.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>Payroll and admin</b><span>You handle payroll, tax, HR, office and equipment.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>Ongoing support</b><span>Up to you.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>Your role</b><span>Do it all, at local salary costs.</span></div></li></ul></div></div></div>
+<p class="center note2"><a class="ul" href="#contact">Book a discovery call</a> to see if WER2WORK is the right fit.</p>
+</div>
+</section><section id="benefits">
+<div class="wrap">
+<div class="head"><p class="label">Why WER2WORK</p><h2>Why founders choose WER2WORK.</h2></div>
+<div class="grid3">
+<div class="card"><img class="bic sm" src="icons/clover.png" alt=""><h3>Dedicated to you</h3><p>Your EA works only for your business. No sharing, no juggling other clients.</p></div>
+<div class="card"><img class="bic sm" src="icons/s.png" alt=""><h3>Fully managed</h3><p>We employ, pay and look after your EA in South Africa. No overseas payroll or HR for you.</p></div>
+<div class="card"><img class="bic sm" src="icons/star.png" alt=""><h3>Top 5% only</h3><p>Every EA passes our skills, communication and AI tools assessments before you meet them.</p></div>
+<div class="card"><img class="bic sm" src="icons/swirl.png" alt=""><h3>Works your hours</h3><p>UK hours, US East Coast or Canadian Eastern time. Your day is their day.</p></div>
+<div class="card"><img class="bic sm" src="icons/chev.png" alt=""><h3>Month to month</h3><p>No long contracts. We keep your business by doing great work.</p></div>
+<div class="card"><img class="bic sm" src="icons/steps.png" alt=""><h3>Guaranteed</h3><p>If your EA leaves, we replace them at no extra cost.</p></div>
+</div>
+</div>
+</section></main>
+<main data-page="roles" data-title="Roles" hidden>
+<section class="phero pat"><div class="wrap"><p class="label">Roles</p><h1>Find the right level for your business.</h1><p class="sub" style="margin:0;max-width:680px">Administrative Assistant, Executive Assistant or Senior Executive Assistant. One all in monthly fee for each.</p></div></section>
+<section class="hs" style="padding-top:24px">
 <div class="wrap split">
-<div class="col"><h2 class="ds">What an Executive Assistant costs</h2></div>
-<div class="col lead">
-<p>Your fee is tailored to the role. It comes down to the level of experience you need and the scope of the work.</p>
-<p>An assistant who runs projects and automation is a different hire from one who keeps your inbox, diary and travel in order. That's why we have <a class="ul" href="#roles">three levels</a>.</p>
-<p>Every level is one all in monthly fee that covers salary, payroll, tax, legal, equipment and IT support. UK founders are billed in pounds, and contracts are month to month.</p>
-<p>Tell us about the role and we'll give you a <a class="ul" href="#contact">tailored quote</a>.</p>
+<div class="col">
+<h2 class="ds">Which role is right for your business?</h2>
+<p class="lead">All three take admin off your plate. The difference is how much of your week they own and how senior the work is. Every role is built for founders in the <a href="#where-we-work">UK, USA and Canada</a>.</p>
+<p class="lead">Compare them side by side below.</p>
+</div>
+<div class="stack">
+<a class="rcard" href="#contact"><h3 class="ds">Administrative Assistant</h3><p>Keeps the everyday running: inbox, diary, bookings, documents and data entry.</p><span class="more">Get a tailored quote <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+<a class="rcard hot" href="#contact"><h3 class="ds">Executive Assistant</h3><p>Works directly with you: calendar, communication, travel, meetings and follow through.</p><span class="more">Get a tailored quote <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+<a class="rcard" href="#contact"><h3 class="ds">Senior Executive Assistant</h3><p>Your right hand: projects, research, automation and liaison with your board, clients and partners.</p><span class="more">Get a tailored quote <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+</div>
+</div>
+</section><section id="pricing" style="background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+<div class="wrap">
+<div class="pricenote">
+<div style="display:flex;flex-direction:column;gap:14px"><p class="label">Choose your level</p><h2>Three levels. One all in monthly fee.</h2></div>
+<p>Pick the level that fits the role. Your fee covers salary, payroll, tax, legal, equipment, IT support and account management. We'll give you a tailored quote on your discovery call.</p>
+</div>
+<div class="grid3">
+<div class="tier"><div class="tiertop"><img class="bic" src="icons/steps.png" alt=""><svg class="lvl" viewBox="0 0 48 20" aria-hidden="true"><path d="M2 1A9 9 0 0 1 2 19Z" fill="#4F1015"/><path d="M15 1A9 9 0 0 1 15 19Z" fill="#E2D6D0"/><path d="M28 1A9 9 0 0 1 28 19Z" fill="#E2D6D0"/></svg></div><span class="yrs">0 TO 2 YEARS EXPERIENCE</span><h3 style="font-size:26px">Administrative Assistant</h3><p style="margin:0;color:var(--muted)">For founders who need reliable everyday support.</p><ul><li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Inbox, diary and bookings</li><li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Documents and data entry</li><li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Expenses and invoices</li></ul><a class="btn ghost" href="#contact">Get a tailored quote</a></div>
+<div class="tier feat"><span class="badge">MOST POPULAR</span><div class="tiertop"><img class="bic" src="icons/swirl.png" alt=""><svg class="lvl" viewBox="0 0 48 20" aria-hidden="true"><path d="M2 1A9 9 0 0 1 2 19Z" fill="#4F1015"/><path d="M15 1A9 9 0 0 1 15 19Z" fill="#4F1015"/><path d="M28 1A9 9 0 0 1 28 19Z" fill="#E2D6D0"/></svg></div><span class="yrs">2 TO 5 YEARS EXPERIENCE</span><h3 style="font-size:26px">Executive Assistant</h3><p style="margin:0;color:var(--muted)">For founders ready to hand over the admin for good.</p><ul><li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Everything in Administrative Assistant</li><li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Travel, meetings and follow ups</li><li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Investor and client communication</li></ul><a class="btn" href="#contact">Get a tailored quote</a></div>
+<div class="tier"><div class="tiertop"><img class="bic" src="icons/chev.png" alt=""><svg class="lvl" viewBox="0 0 48 20" aria-hidden="true"><path d="M2 1A9 9 0 0 1 2 19Z" fill="#4F1015"/><path d="M15 1A9 9 0 0 1 15 19Z" fill="#4F1015"/><path d="M28 1A9 9 0 0 1 28 19Z" fill="#4F1015"/></svg></div><span class="yrs">5 TO 10 YEARS EXPERIENCE</span><h3 style="font-size:26px">Senior Executive Assistant</h3><p style="margin:0;color:var(--muted)">For founders who need a right hand, not just support.</p><ul><li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Everything in Executive Assistant</li><li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Projects, research and reporting</li><li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Automation with Zapier, Make and AI tools</li><li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Board and stakeholder liaison</li></ul><a class="btn ghost" href="#contact">Get a tailored quote</a></div>
+</div>
+<div class="incl"><p class="label" style="margin-right:8px">Every level includes</p><span><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>1 business day response</span><span><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Office set up and equipment</span><span><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>IT support</span><span><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Payroll, tax and legal</span><span><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Support for in scope queries</span><span><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Free replacement guarantee</span></div>
+<p style="margin:20px 0 0;color:var(--muted)">Not sure which level you need? <a href="#contact">We'll help you choose on your discovery call.</a></p>
+</div>
+</section>
+
+</main>
+<main data-page="how-it-works" data-title="How it works" hidden>
+<section class="phero"><div class="wrap"><p class="label">How it works</p><h1>Three steps. We do the heavy lifting.</h1><p class="sub" style="margin:0;max-width:680px">From discovery call to your EA&#39;s first day, and the platform and vetting behind every placement.</p></div></section>
+<section id="how" style="padding-top:24px">
+<div class="wrap">
+<div class="grid3">
+<div class="card step"><b>01</b><h3>Tell us what you need</h3><p>A discovery call to understand your needs and where your time is going.</p></div>
+<div class="card step"><b>02</b><h3>Meet your match</h3><p>Shortlisted through our skills assessment and scoring. We discuss our proposed solution, you interview and you choose.</p></div>
+<div class="card step"><b>03</b><h3>Start working together</h3><p>We onboard your EA, then put our 90 day plan into action to get you up and running.</p></div>
+</div>
+<div class="card" style="margin-top:18px;background:#fff"><h3>One hiring path. Fully managed.</h3><p>Your EA is a WER2WORK employee in South Africa. We handle payroll, tax, HR, equipment and IT, so you get dedicated support without setting anything up overseas.</p></div>
+</div>
+</section>
+
+<section class="platform" id="platform">
+<div class="wrap">
+<div class="head"><p class="label">The platform</p><h2>Not just a great assistant. A system behind every placement.</h2><p class="sub" style="margin:0;font-size:18px;color:var(--muted)">Most outsourcing goes quiet after the hire. Ours doesn't.</p></div>
+<div class="flow" aria-label="How the platform works">
+<div class="node"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></span><code>STEP 01</code><strong>Match</strong></div>
+<div class="node"><span class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span><code>STEP 02</code><strong>Onboard</strong></div>
+<div class="node"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 11l2 2 4-4"/></svg></span><code>STEP 03</code><strong>Manage</strong></div>
+<div class="node"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></span><code>STEP 04</code><strong>Time back</strong></div>
+</div>
+<div class="grid4">
+<div class="card" style="background:#fff"><img class="bic sm" src="icons/star.png" alt=""><h3>Skills based matching</h3><p>Candidates are scored on structured assessments before you see a profile.</p></div>
+<div class="card" style="background:#fff"><img class="bic sm" src="icons/swirl.png" alt=""><h3>AI trained assistants</h3><p>Your EA drafts, researches and summarises with AI tools, so more gets done.</p></div>
+<div class="card" style="background:#fff"><img class="bic sm" src="icons/clover.png" alt=""><h3>Dedicated account manager</h3><p>Regular check ins with you and your EA, so small issues never become big ones.</p></div>
+<div class="card" style="background:#fff"><img class="bic sm" src="icons/s.png" alt=""><h3>Secure by default</h3><p>GDPR and POPIA aware processes, managed devices and controlled access.</p></div>
+</div>
+
+<div class="dash">
+<div style="display:flex;flex-direction:column;gap:14px">
+<p class="label">Your first 90 days</p>
+<h3 style="font-size:32px;line-height:1.15">A clear plan from day one.</h3>
+<p style="margin:0;color:var(--muted)">Every placement starts with a 90 day plan. You know exactly what gets handed over and when, and your account manager checks in along the way. By day 90, your EA is running the work you used to carry.</p>
+<a class="btn" href="#contact" style="align-self:flex-start">Book a discovery call</a>
+</div>
+<div class="screen plan90">
+<div class="ph"><span class="pd">DAYS 1 TO 30</span><b>Settle in</b><p>We identify the top priorities to remove from your plate.</p><i><em style="width:33%"></em></i></div>
+<div class="ph"><span class="pd">DAYS 31 TO 60</span><b>Take over</b><p>Your EA takes over and looks for opportunities to streamline and automate.</p><i><em style="width:66%"></em></i></div>
+<div class="ph"><span class="pd">DAYS 61 TO 90</span><b>Run with it</b><p>Projects, research and smarter ways of working. We review progress with you.</p><i><em style="width:100%"></em></i></div>
+<div class="goal"><span>The goal</span><b>Up to 32 hours a week back</b></div>
+</div>
+</div>
+
+<div class="tools">
+<p class="label" style="margin:0 12px 0 0;color:var(--muted)">Works in the tools you use</p>
+<span>Google Workspace</span><span>Microsoft 365</span><span>Slack</span><span>Notion</span><span>HubSpot</span><span>Zoom</span><span>ChatGPT</span><span>Claude</span><span>Microsoft Teams</span><span>Calendly</span><span>Canva</span><span>Trello</span><span>Asana</span><span>Monday.com</span><span>Airtable</span><span>Dropbox</span><span>DocuSign</span><span>Xero</span><span>QuickBooks</span><span>Dext</span><span>Expensify</span><span>Zapier</span><span>Make</span><span>Gemini</span><span>Microsoft Copilot</span><span>LinkedIn</span><span>WhatsApp Business</span>
 </div>
 </div>
 </section>
@@ -666,7 +839,7 @@ h2.ds em{font-style:italic}
 <section class="hs blushbg">
 <div class="wrap">
 <div class="split">
-<div class="col"><h2 class="ds">Vetted before you meet them</h2><a class="btn ghost" href="#how-it-works" style="align-self:flex-start">See how we vet our EAs</a></div>
+<div class="col"><h2 class="ds">Vetted before you meet them</h2><a class="btn ghost" href="#apply" style="align-self:flex-start">Apply as an EA</a></div>
 <div class="col lead">
 <p>Every candidate goes through a structured, multi step assessment before you see a profile.</p>
 <p>It covers background checks, a skills assessment, a written communication test, an AI tools test and a culture and values interview. We're looking for people who think clearly, communicate well and care about doing great work.</p>
@@ -695,194 +868,11 @@ h2.ds em{font-style:italic}
 </div>
 </section>
 
-<section class="hs">
-<div class="wrap">
-<h2 class="ds">Our EAs deliver excellence</h2>
-<p class="lead" style="margin-top:18px">Every WER2WORK EA is assessed on the qualities founders rely on most.</p>
-<div class="qgrid"><div><span class="qi" aria-hidden="true"><svg viewBox="0 0 40 40"><circle cx="14" cy="20" r="11"/><circle cx="26" cy="20" r="11" fill-opacity=".55"/></svg></span><b>Communication</b></div><div><span class="qi" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M20 4l6 10-6 6-6-6zM36 20l-10 6-6-6 6-6zM20 36l-6-10 6-6 6 6zM4 20l10-6 6 6-6 6z"/></svg></span><b>Problem solving</b></div><div><span class="qi" aria-hidden="true"><svg viewBox="0 0 40 40"><g stroke="currentColor" stroke-width="4" stroke-linecap="round"><path d="M20 5v30M5 20h30M9.4 9.4l21.2 21.2M30.6 9.4L9.4 30.6"/></g></svg></span><b>Reliability</b></div><div><span class="qi" aria-hidden="true"><svg viewBox="0 0 40 40"><ellipse cx="20" cy="9" rx="15" ry="4"/><ellipse cx="20" cy="20" rx="15" ry="5"/><ellipse cx="20" cy="31" rx="15" ry="4"/></svg></span><b>Productivity</b></div><div><span class="qi" aria-hidden="true"><svg viewBox="0 0 40 40"><rect x="5" y="5" width="10" height="10"/><rect x="25" y="5" width="10" height="10"/><rect x="15" y="15" width="10" height="10"/><rect x="5" y="25" width="10" height="10"/><rect x="25" y="25" width="10" height="10"/></svg></span><b>Collaboration</b></div><div><span class="qi" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M20 3a17 17 0 1 0 0.01 0zM20 10c1 6 4 9 10 10-6 1-9 4-10 10-1-6-4-9-10-10 6-1 9-4 10-10z" fill-rule="evenodd"/></svg></span><b>Adaptability</b></div></div>
-</div>
-</section>
-<section class="hs" style="padding-top:0">
-<div class="wrap">
-<div class="center" style="margin-bottom:56px"><h2 class="ds">How WER2WORK compares</h2><p class="lead">The support you get depends on who you hire through.</p></div>
-<div class="cmpwrap"><div class="cmp"><div class="ccol"><div class="ch"><h3 class="ds">Recruiting agencies</h3><p>Help finding a direct hire</p></div><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>Talent search</b><span>A recruiter finds candidates for your opening.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>Candidate assessment</b><span>The agency screens candidates. You interview and choose.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>How you hire</b><span>You employ them directly.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>Payroll and admin</b><span>Your company handles employment, payroll and tax.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>Ongoing support</b><span>Usually ends once the hire is made.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>Your role</b><span>Choose, onboard and manage your hire.</span></div></li></ul></div><div class="ccol hot"><div class="ch"><h3 class="ds">WER2WORK</h3><p>A dedicated EA, fully managed</p></div><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6"/></svg><div><b>Talent search</b><span>We source candidates around your role and how you work.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6"/></svg><div><b>Candidate assessment</b><span>Only the top 5% pass our assessments before you meet them.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6"/></svg><div><b>How you hire</b><span>Full time, fully managed, month to month.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6"/></svg><div><b>Payroll and admin</b><span>We handle payroll, tax, legal, HR, equipment and IT.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6"/></svg><div><b>Ongoing support</b><span>Onboarding, AI training, regular check ins, a dedicated account manager and a replacement guarantee.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6"/></svg><div><b>Your role</b><span>Pick your match and direct their day to day work.</span></div></li></ul></div><div class="ccol"><div class="ch"><h3 class="ds">Freelance platforms</h3><p>A marketplace of freelancers</p></div><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>Talent search</b><span>You browse profiles or post a job.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>Candidate assessment</b><span>You review experience and fit yourself.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>How you hire</b><span>Hourly or project work, often shared with other clients.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>Payroll and admin</b><span>Payment tools vary. You manage the rest.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>Ongoing support</b><span>Platform support only.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>Your role</b><span>Find, brief and manage the freelancer.</span></div></li></ul></div><div class="ccol"><div class="ch"><h3 class="ds">Hiring locally</h3><p>Your own in house hire</p></div><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>Talent search</b><span>You advertise and search yourself.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>Candidate assessment</b><span>You screen and interview every candidate.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>How you hire</b><span>A permanent employee on your payroll.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>Payroll and admin</b><span>You handle payroll, tax, HR, office and equipment.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>Ongoing support</b><span>Up to you.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><div><b>Your role</b><span>Do it all, at local salary costs.</span></div></li></ul></div></div></div>
-<p class="center note2"><a class="ul" href="#contact">Book a discovery call</a> to see if WER2WORK is the right fit.</p>
-</div>
-</section>
-<section id="benefits">
-<div class="wrap">
-<div class="head"><p class="label">Why WER2WORK</p><h2>Why founders choose WER2WORK.</h2></div>
-<div class="grid3">
-<div class="card"><span class="moon" aria-hidden="true"><i></i><i></i></span><h3>Dedicated to you</h3><p>Your EA works only for your business. No sharing, no juggling other clients.</p></div>
-<div class="card"><span class="moon" aria-hidden="true"><i></i><i></i></span><h3>Fully managed</h3><p>We employ, pay and look after your EA in South Africa. No overseas payroll or HR for you.</p></div>
-<div class="card"><span class="moon" aria-hidden="true"><i></i><i></i></span><h3>Top 5% only</h3><p>Every EA passes our skills, communication and AI tools assessments before you meet them.</p></div>
-<div class="card"><span class="moon" aria-hidden="true"><i></i><i></i></span><h3>Works your hours</h3><p>UK hours, US East Coast or Canadian Eastern time. Your day is their day.</p></div>
-<div class="card"><span class="moon" aria-hidden="true"><i></i><i></i></span><h3>Month to month</h3><p>No long contracts. We keep your business by doing great work.</p></div>
-<div class="card"><span class="moon" aria-hidden="true"><i></i><i></i></span><h3>Guaranteed</h3><p>If your EA leaves, we replace them at no extra cost.</p></div>
-</div>
-</div>
-</section>
-
-<section class="hs" style="padding-top:0">
-<div class="wrap">
-<h2 class="ds">See how WER2WORK fits your business</h2>
-<p class="lead" style="margin-top:18px">Explore the roles, support and questions most relevant to you.</p>
-<div class="fgrid"><a class="fcard" href="#contact"><span class="fi" style="color:var(--maroon);background:var(--blush)"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="16"/></svg></span><b>Solo founders</b><span class="fa" aria-hidden="true">&#8599;</span></a><a class="fcard" href="#roles"><span class="fi" style="color:var(--maroon);background:var(--teal)"><svg viewBox="0 0 40 40"><path d="M4 36a16 16 0 0 1 32 0zM20 4a10 10 0 1 1-.01 0z"/></svg></span><b>Startups</b><span class="fa" aria-hidden="true">&#8599;</span></a><a class="fcard" href="#services"><span class="fi" style="color:var(--maroon);background:var(--sage)"><svg viewBox="0 0 40 40"><rect x="4" y="18" width="18" height="18"/><rect x="18" y="4" width="18" height="18" fill-opacity=".6"/></svg></span><b>Small businesses</b><span class="fa" aria-hidden="true">&#8599;</span></a><a class="fcard" href="#roles"><span class="fi" style="color:var(--maroon);background:var(--mustard)"><svg viewBox="0 0 40 40"><path d="M20 4l16 9H4zM7 16h5v14H7zM17.5 16h5v14h-5zM28 16h5v14h-5zM4 32h32v4H4z"/></svg></span><b>Law firms</b><span class="fa" aria-hidden="true">&#8599;</span></a><a class="fcard" href="#how-it-works"><span class="fi" style="color:var(--maroon);background:var(--rose)"><svg viewBox="0 0 40 40"><path d="M20 2A18 18 0 1 0 38 20H28A8 8 0 1 1 20 12z"/></svg></span><b>Professional services</b><span class="fa" aria-hidden="true">&#8599;</span></a></div>
-</div>
-</section>
-<section class="hs" style="padding-top:0">
-<div class="wrap">
-<div class="band2">
-<div class="wm" aria-hidden="true"><span>W</span><span>W</span></div>
-<h2 class="ds">The right choice depends on how much of your week you want back.</h2>
-<div style="display:flex;flex-wrap:wrap;gap:12px;position:relative"><a class="btn" href="#contact">Book a discovery call</a><a class="btn ghost" href="#how-it-works">See how it works</a></div>
-</div>
-</div>
-</section>
-</main>
-<main data-page="services" data-title="Services" hidden>
-<section class="phero"><div class="wrap"><p class="label">Services</p><h1>Everything that pulls you away from the work only you can do.</h1><p class="sub" style="margin:0;max-width:680px">A dedicated Executive Assistant for founders in the UK, USA and Canada, handling the admin so you can focus on growth.</p></div></section>
-<section id="s-services" style="padding-top:24px">
-<div class="wrap">
-<div class="head"><p class="label">What your EA handles</p><h2>Everything that pulls you away from the work only you can do.</h2></div>
-<div class="grid3">
-<div class="card"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><h3>Calendar and scheduling</h3><p>Your diary protected and meetings booked across time zones.</p></div>
-<div class="card"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><h3>Inbox and communication</h3><p>Triage, drafted replies and follow ups. You only see what needs you.</p></div>
-<div class="card"><span class="ic"><svg viewBox="0 0 24 24"><path d="M2 16l20-8-6 12-3-5-5-2z"/></svg></span><h3>Travel and logistics</h3><p>Flights, hotels and itineraries sorted before you ask.</p></div>
-<div class="card"><span class="ic"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h7"/></svg></span><h3>Meetings and documents</h3><p>Agendas, notes, actions and decks prepared and filed.</p></div>
-<div class="card"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/></svg></span><h3>Expenses and admin</h3><p>Receipts, invoices and reimbursements handled every month.</p></div>
-<div class="card"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg></span><h3>Projects and follow through</h3><p>Loose ends tracked, chased and closed.</p></div>
-</div>
-</div>
-</section>
-
-
-<section style="padding-top:0">
-<div class="wrap ceo">
-<div style="display:flex;flex-direction:column;gap:16px">
-<p class="label">For founders and CEOs</p>
-<h2>More than admin. A right hand for the person running the business.</h2>
-<p class="sub" style="margin:0;font-size:18px;color:var(--muted)">Founders don't just need emails answered. They need someone who knows what matters this week and protects their time around it.</p>
-</div>
-<ul>
-<li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Diaries managed across time zones, from investors and board members to clients</li>
-<li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Communication with investors, partners and customers, in your voice</li>
-<li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Confidential information handled with care, from contracts to payroll</li>
-<li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Board packs, investor updates and meeting follow through</li>
-<li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Personal admin too, if you want it, like appointments and family travel</li>
-</ul>
-</div>
-</section>
-
-</main>
-<main data-page="roles" data-title="Roles" hidden>
-<section class="phero pat"><div class="wrap"><p class="label">Roles</p><h1>Find the right level for your business.</h1><p class="sub" style="margin:0;max-width:680px">Administrative Assistant, Executive Assistant or Senior Executive Assistant. One all in monthly fee for each.</p></div></section>
-<section id="pricing" style="background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
-<div class="wrap">
-<div class="pricenote">
-<div style="display:flex;flex-direction:column;gap:14px"><p class="label">Choose your level</p><h2>Three levels. One all in monthly fee.</h2></div>
-<p>Pick the level that fits the role. Your fee covers salary, payroll, tax, legal, equipment, IT support and account management. We'll give you a tailored quote on your discovery call.</p>
-</div>
-<div class="grid3">
-<div class="tier"><div class="tiertop"><img class="bic" src="icons/steps.png" alt=""><svg class="lvl" viewBox="0 0 48 20" aria-hidden="true"><path d="M2 1A9 9 0 0 1 2 19Z" fill="#4F1015"/><path d="M15 1A9 9 0 0 1 15 19Z" fill="#E2D6D0"/><path d="M28 1A9 9 0 0 1 28 19Z" fill="#E2D6D0"/></svg></div><span class="yrs">0 TO 2 YEARS EXPERIENCE</span><h3 style="font-size:26px">Administrative Assistant</h3><p style="margin:0;color:var(--muted)">For founders who need reliable everyday support.</p><ul><li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Inbox, diary and bookings</li><li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Documents and data entry</li><li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Expenses and invoices</li></ul><a class="btn ghost" href="#contact">Get a tailored quote</a></div>
-<div class="tier feat"><span class="badge">MOST POPULAR</span><div class="tiertop"><img class="bic" src="icons/swirl.png" alt=""><svg class="lvl" viewBox="0 0 48 20" aria-hidden="true"><path d="M2 1A9 9 0 0 1 2 19Z" fill="#4F1015"/><path d="M15 1A9 9 0 0 1 15 19Z" fill="#4F1015"/><path d="M28 1A9 9 0 0 1 28 19Z" fill="#E2D6D0"/></svg></div><span class="yrs">2 TO 5 YEARS EXPERIENCE</span><h3 style="font-size:26px">Executive Assistant</h3><p style="margin:0;color:var(--muted)">For founders ready to hand over the admin for good.</p><ul><li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Everything in Administrative Assistant</li><li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Travel, meetings and follow ups</li><li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Investor and client communication</li></ul><a class="btn" href="#contact">Get a tailored quote</a></div>
-<div class="tier"><div class="tiertop"><img class="bic" src="icons/chev.png" alt=""><svg class="lvl" viewBox="0 0 48 20" aria-hidden="true"><path d="M2 1A9 9 0 0 1 2 19Z" fill="#4F1015"/><path d="M15 1A9 9 0 0 1 15 19Z" fill="#4F1015"/><path d="M28 1A9 9 0 0 1 28 19Z" fill="#4F1015"/></svg></div><span class="yrs">5 TO 10 YEARS EXPERIENCE</span><h3 style="font-size:26px">Senior Executive Assistant</h3><p style="margin:0;color:var(--muted)">For founders who need a right hand, not just support.</p><ul><li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Everything in Executive Assistant</li><li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Projects, research and reporting</li><li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Automation with Zapier, Make and AI tools</li><li><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Board and stakeholder liaison</li></ul><a class="btn ghost" href="#contact">Get a tailored quote</a></div>
-</div>
-<div class="incl"><p class="label" style="margin-right:8px">Every level includes</p><span><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>1 business day response</span><span><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Office set up and equipment</span><span><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>IT support</span><span><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Payroll, tax and legal</span><span><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Support for in scope queries</span><span><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Free replacement guarantee</span></div>
-<p style="margin:20px 0 0;color:var(--muted)">Not sure which level you need? <a href="#contact">We'll help you choose on your discovery call.</a></p>
-</div>
-</section>
-
-</main>
-<main data-page="how-it-works" data-title="How it works" hidden>
-<section class="phero"><div class="wrap"><p class="label">How it works</p><h1>Three steps. We do the heavy lifting.</h1><p class="sub" style="margin:0;max-width:680px">From discovery call to your EA&#39;s first day, and the platform and vetting behind every placement.</p></div></section>
-<section id="how" style="padding-top:24px">
-<div class="wrap">
-<div class="head"><p class="label">How it works</p><h2>Three steps. We do the heavy lifting.</h2></div>
-<div class="grid3">
-<div class="card step"><b>01</b><h3>Tell us what you need</h3><p>A discovery call to understand your needs and where your time is going.</p></div>
-<div class="card step"><b>02</b><h3>Meet your match</h3><p>Shortlisted through our skills assessment and scoring. We discuss our proposed solution, you interview and you choose.</p></div>
-<div class="card step"><b>03</b><h3>Start working together</h3><p>We onboard your EA, then put our 90 day plan into action to get you up and running.</p></div>
-</div>
-<div class="card" style="margin-top:18px;background:#fff"><h3>One hiring path. Fully managed.</h3><p>Your EA is a WER2WORK employee in South Africa. We handle payroll, tax, HR, equipment and IT, so you get dedicated support without setting anything up overseas.</p></div>
-</div>
-</section>
-
-<section class="platform" id="platform">
-<div class="wrap">
-<div class="head"><p class="label">The platform</p><h2>Not just a great assistant. A system behind every placement.</h2><p class="sub" style="margin:0;font-size:18px;color:var(--muted)">Most outsourcing goes quiet after the hire. Ours doesn't.</p></div>
-<div class="flow" aria-label="How the platform works">
-<div class="node"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></span><code>STEP 01</code><strong>Match</strong></div>
-<div class="node"><span class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span><code>STEP 02</code><strong>Onboard</strong></div>
-<div class="node"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 11l2 2 4-4"/></svg></span><code>STEP 03</code><strong>Manage</strong></div>
-<div class="node"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></span><code>STEP 04</code><strong>Time back</strong></div>
-</div>
-<div class="grid4">
-<div class="card" style="background:#fff"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></span><h3>Skills based matching</h3><p>Candidates are scored on structured assessments before you see a profile.</p></div>
-<div class="card" style="background:#fff"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l2.5 5.5L20 11l-5.5 2.5L12 19l-2.5-5.5L4 11l5.5-2.5z"/></svg></span><h3>AI trained assistants</h3><p>Your EA drafts, researches and summarises with AI tools, so more gets done.</p></div>
-<div class="card" style="background:#fff"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><h3>Dedicated account manager</h3><p>Regular check ins with you and your EA, so small issues never become big ones.</p></div>
-<div class="card" style="background:#fff"><span class="ic"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span><h3>Secure by default</h3><p>GDPR and POPIA aware processes, managed devices and controlled access.</p></div>
-</div>
-
-<div class="dash">
-<div style="display:flex;flex-direction:column;gap:14px">
-<p class="label">Your first 90 days</p>
-<h3 style="font-size:32px;line-height:1.15">A clear plan from day one.</h3>
-<p style="margin:0;color:var(--muted)">Every placement starts with a 90 day plan. You know exactly what gets handed over and when, and your account manager checks in along the way. By day 90, your EA is running the work you used to carry.</p>
-<a class="btn" href="#contact" style="align-self:flex-start">Book a discovery call</a>
-</div>
-<div class="screen plan90">
-<div class="ph"><span class="pd">DAYS 1 TO 30</span><b>Settle in</b><p>We identify the top priorities to remove from your plate.</p><i><em style="width:33%"></em></i></div>
-<div class="ph"><span class="pd">DAYS 31 TO 60</span><b>Take over</b><p>Your EA takes over and looks for opportunities to streamline and automate.</p><i><em style="width:66%"></em></i></div>
-<div class="ph"><span class="pd">DAYS 61 TO 90</span><b>Run with it</b><p>Projects, research and smarter ways of working. We review progress with you.</p><i><em style="width:100%"></em></i></div>
-<div class="goal"><span>The goal</span><b>Up to 32 hours a week back</b></div>
-</div>
-</div>
-
-<div class="tools">
-<p class="label" style="margin:0 12px 0 0;color:var(--muted)">Works in the tools you use</p>
-<span>Google Workspace</span><span>Microsoft 365</span><span>Slack</span><span>Notion</span><span>HubSpot</span><span>Zoom</span><span>ChatGPT</span><span>Claude</span><span>Microsoft Teams</span><span>Calendly</span><span>Canva</span><span>Trello</span><span>Asana</span><span>Monday.com</span><span>Airtable</span><span>Dropbox</span><span>DocuSign</span><span>Xero</span><span>QuickBooks</span><span>Dext</span><span>Expensify</span><span>Zapier</span><span>Make</span><span>Gemini</span><span>Microsoft Copilot</span><span>LinkedIn</span><span>WhatsApp Business</span>
-</div>
-</div>
-</section>
-
-<section>
-<div class="wrap two">
-<div>
-<p class="label">How we vet</p>
-<h2 style="margin-top:14px">Most applicants don't make it. That's the point.</h2>
-<div class="vet">
-<div><span>01</span>Background checks</div>
-<div><span>02</span>Skills assessment</div>
-<div><span>03</span>Written communication test</div>
-<div><span>04</span>AI tools test</div>
-<div><span>05</span>Culture and values interview</div>
-</div>
-<p style="color:var(--maroon);font-family:'Playfair Display',serif;font-weight:700;font-size:22px;margin:18px 0 0">Only the top 5% of applicants become WER2WORK EAs.</p>
-</div>
-</div>
-</section>
-
-<section style="padding-top:0">
-<div class="wrap">
-<div class="head"><p class="label">What we look for</p><h2>What every WER2WORK EA brings.</h2></div>
-<div class="grid3">
-<div class="card"><h3>Proven experience</h3><p>The right years for their level, from 0 to 2 for Administrative Assistants up to 5 to 10 for Senior EAs.</p></div>
-<div class="card"><h3>Discretion</h3><p>Trusted with confidential information, from investor updates to payroll.</p></div>
-<div class="card"><h3>Tool fluency</h3><p>Confident in Google Workspace, Microsoft 365, calendar tools and AI assistants.</p></div>
-<div class="card"><h3>Excellent English</h3><p>Clear, professional writing and speaking for UK and North American businesses.</p></div>
-<div class="card"><h3>Your hours</h3><p>Available for the business hours of the UK, US or Canada.</p></div>
-<div class="card"><h3>Good judgment</h3><p>Sets priorities, spots problems early and gets on with it without being chased.</p></div>
-</div>
-</div>
-</section>
-
 </main>
 <main data-page="where-we-work" data-title="Where we work" hidden>
 <section class="phero pat pink"><div class="wrap"><p class="label">Where we work</p><h1>Built for founders in the UK, USA and Canada.</h1><p class="sub" style="margin:0;max-width:680px">Your EA lives in South Africa and works your business hours, wherever you are.</p></div></section>
 <section id="countries" style="padding-top:24px">
 <div class="wrap">
-<div class="head"><p class="label">Where we work</p><h2>Built for founders in the UK, USA and Canada.</h2><p class="sub" style="margin:0;font-size:18px;color:var(--muted)">Your EA lives in South Africa and works your business hours, wherever you're based.</p></div>
 <div class="grid3">
 <div class="country"><div class="top"><svg viewBox="0 0 60 30" aria-hidden="true"><rect width="60" height="30" fill="#012169"/><path d="M0 0L60 30M60 0L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0L60 30M60 0L0 30" stroke="#C8102E" stroke-width="2"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="6"/></svg><h3>United Kingdom</h3></div><small>1 TO 2 HOURS AHEAD OF YOU</small><p>The same working day as you. Your EA is online when you start and still there when you finish.</p><p>London, Manchester, Leeds, Liverpool, Glasgow, Edinburgh and beyond. Billed in pounds sterling.</p></div>
 <div class="country"><div class="top"><svg viewBox="0 0 60 30" aria-hidden="true"><rect width="60" height="30" fill="#fff"/><rect y="0.00" width="60" height="2.31" fill="#B22234"/><rect y="4.62" width="60" height="2.31" fill="#B22234"/><rect y="9.23" width="60" height="2.31" fill="#B22234"/><rect y="13.85" width="60" height="2.31" fill="#B22234"/><rect y="18.46" width="60" height="2.31" fill="#B22234"/><rect y="23.08" width="60" height="2.31" fill="#B22234"/><rect y="27.69" width="60" height="2.31" fill="#B22234"/><rect width="26" height="16.15" fill="#3C3B6E"/></svg><h3>United States</h3></div><small>EAST COAST HOURS</small><p>Your EA works a shifted day that matches yours, so your mornings start with the admin already moving.</p><p>New York and founders across the East Coast.</p></div>
@@ -955,6 +945,7 @@ h2.ds em{font-style:italic}
 <h2>Built by a founder, for founders.</h2>
 <p class="sub" style="margin:0;font-size:18px">I started WER2WORK because founders deserve support they can trust, and South Africa is full of brilliant, hardworking people ready to deliver it. We bring the two together, to a global standard.</p>
 <p style="margin:0"><b style="font-family:'Playfair Display',serif;font-size:20px;color:var(--maroon)">Wethu Gumede</b><br><span style="color:var(--muted);font-size:14px">Founder and CEO, WER2WORK Virtually</span></p>
+<p style="margin:0"><a class="li" href="https://www.linkedin.com/in/nomawethu-gumede-9361b8128/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>Connect on LinkedIn</a></p>
 </div>
 </div>
 </div>
@@ -993,8 +984,7 @@ h2.ds em{font-style:italic}
 <main data-page="faq" data-title="FAQ" hidden>
 <section class="phero"><div class="wrap"><p class="label">FAQ</p><h1>Questions founders ask.</h1><p class="sub" style="margin:0;max-width:680px">Everything you need to know before your discovery call.</p></div></section>
 <section id="s-faq" style="padding-top:24px">
-<div class="wrap" style="max-width:900px">
-<div class="head" style="margin-bottom:20px"><p class="label">FAQ</p><h2>Questions founders ask</h2></div>
+<div class="wrap">
 <details><summary>What does an Executive Assistant do for a founder?<span aria-hidden="true">+</span></summary><p>They take over your diary, inbox, travel, meeting prep, expenses and follow ups, so your time goes on the work only you can do.</p></details>
 <details><summary>Which countries do you work with?<span aria-hidden="true">+</span></summary><p>We support founders in the United Kingdom, the United States and Canada.</p></details>
 <details><summary>Will my EA work my hours?<span aria-hidden="true">+</span></summary><p>Yes. Your EA works your business hours, whether you're in London, Manchester, New York or Toronto.</p></details>
@@ -1073,9 +1063,9 @@ h2.ds em{font-style:italic}
 
 <footer>
 <div class="wrap">
-<div style="display:flex;gap:16px;align-items:center"><img class="logoimg" src="logo.png" alt="" width="64" height="64"><div><b class="serif" style="color:var(--maroon);font-size:18px">WER2WORK Virtually</b><br><i style="font-family:'Source Serif 4',serif">Global Standard. African Excellence.</i></div></div>
-<div class="flinks"><a href="#apply">Apply as an EA</a><a href="#services">Services</a><a href="#roles">Roles</a><a href="#how-it-works">How it works</a><a href="#where-we-work">Where we work</a><a href="#about">About us</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
-<div><a href="mailto:admin@wer2work.com">admin@wer2work.com</a><br>+27 76 254 5505</div>
+<div style="display:flex;gap:16px;align-items:center"><img class="logoimg" src="logo-maroon.png" alt="" width="64" height="64"><div><b class="wordmark">WER2WORK</b><br><i style="font-family:'Source Serif 4',serif">Global Standard. African Excellence.</i></div></div>
+<div class="flinks"><a href="#apply">Apply as an EA</a><a href="#about">About us</a><a href="#services">Services</a><a href="#roles">Roles</a><a href="#how-it-works">How it works</a><a href="#where-we-work">Where we work</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
+<div><a href="mailto:admin@wer2work.com">admin@wer2work.com</a></div>
 <div>Serving founders in the UK, USA and Canada<br>Proudly South African<br>Lizwilethu Trading (Pty) Ltd<br>B-BBEE Level 1<br>© 2026 WER2WORK Virtually</div>
 </div>
 </footer>
