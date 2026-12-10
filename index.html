@@ -3,7 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>WER2WORK Website Preview</title>
+<title>WER2WORK Virtually | Offshore Executive Assistants for Founders</title>
+<meta name="description" content="WER2WORK places world class offshore Executive Assistants from South Africa with founders in the UK, USA and Canada. Fully managed, working your hours, from one monthly fee.">
+<link rel="canonical" href="https://www.wer2work.com/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WER2WORK Virtually">
+<meta property="og:title" content="WER2WORK Virtually | Offshore Executive Assistants for Founders">
+<meta property="og:description" content="WER2WORK places world class offshore Executive Assistants from South Africa with founders in the UK, USA and Canada. Fully managed, working your hours, from one monthly fee.">
+<meta property="og:url" content="https://www.wer2work.com/">
+<meta property="og:image" content="https://www.wer2work.com/logo-maroon.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Organization", "name": "WER2WORK Virtually", "alternateName": "WER2WORK", "url": "https://www.wer2work.com/", "logo": "https://www.wer2work.com/logo-maroon.png", "slogan": "Global Standard. African Excellence.", "founder": {"@type": "Person", "name": "Wethu Gumede", "jobTitle": "Founder and CEO"}, "address": {"@type": "PostalAddress", "addressCountry": "ZA"}, "areaServed": ["United Kingdom", "United States", "Canada"]}, {"@context": "https://schema.org", "@type": "Service", "name": "Offshore Executive Assistant services", "serviceType": "Virtual and offshore Executive Assistant", "provider": {"@type": "Organization", "name": "WER2WORK Virtually", "url": "https://www.wer2work.com/"}, "areaServed": ["United Kingdom", "United States", "Canada"], "description": "WER2WORK places world class offshore Executive Assistants from South Africa with founders in the UK, USA and Canada. Fully managed, working your hours, from one monthly fee."}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does an Executive Assistant do for a founder?", "acceptedAnswer": {"@type": "Answer", "text": "They take over your diary, inbox, travel, meeting prep, expenses and follow ups, so your time goes on the work only you can do."}}, {"@type": "Question", "name": "Which countries do you work with?", "acceptedAnswer": {"@type": "Answer", "text": "We support founders in the United Kingdom, the United States and Canada."}}, {"@type": "Question", "name": "Will my EA work my hours?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Your EA works your business hours, whether you're in London, Manchester, New York or Toronto."}}, {"@type": "Question", "name": "Can my EA help with personal tasks?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if you want them to. Personal appointments, family travel and household admin can be part of the role."}}, {"@type": "Question", "name": "Who employs the EA?", "acceptedAnswer": {"@type": "Answer", "text": "We do. Payroll, tax, HR, equipment and subscriptions are all on us. You don't need to set up anything in South Africa."}}, {"@type": "Question", "name": "How is pricing worked out?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the level of EA and the scope of the role. You pay one all in monthly fee, and UK founders are billed in pounds. You get a tailored quote on your discovery call."}}, {"@type": "Question", "name": "Is there a long contract?", "acceptedAnswer": {"@type": "Answer", "text": "No. Our contracts are month to month."}}, {"@type": "Question", "name": "What if it doesn't work out?", "acceptedAnswer": {"@type": "Answer", "text": "We replace your EA at no extra cost."}}]}]</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500&family=Source+Serif+4:ital,wght@0,400;0,500;1,400&family=Montserrat:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -535,6 +548,90 @@ nav a,.btn,.label,.tag,.badge,.yrs,.pd,.node code,.float .t,.flagrow small,.cloc
 *{font-variant-numeric:lining-nums}
 .wordmark{font-family:Jost,'Montserrat',sans-serif!important;font-weight:500;letter-spacing:.32em;color:var(--maroon);font-size:18px;display:inline-block;margin-bottom:6px}.wordmark span{font-size:12px;letter-spacing:.28em;font-weight:400;margin-left:4px}
 .li{display:inline-flex;align-items:center;gap:10px;color:var(--maroon);font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:10px 18px;background:#fff}.li:hover{background:var(--blush)}.li svg{width:18px;height:18px}
+
+/* ===== motion ===== */
+.mo .rv{opacity:0;translate:0 28px;transition:opacity .8s cubic-bezier(.2,.7,.2,1),translate .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.mo .rv.in{opacity:1;translate:0 0}
+.mo .hero .heroimg,.mo .hero .arch,.mo .hero img.photo{transition-duration:1.1s}
+@keyframes hlDraw{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+.mo .hero h1 span:after,.mo .plan90 .goal b:after,.mo .slog mark:after{clip-path:inset(0 100% 0 0)}
+.mo .hl-on:after{animation:hlDraw .9s cubic-bezier(.6,.1,.2,1) forwards;animation-delay:var(--hd,.2s)}
+@keyframes bob{0%,100%{translate:0 0}50%{translate:0 -10px}}
+.mo .float{animation:bob 5s ease-in-out infinite}
+.card,.tier,.country,.stat,.fcard,.bcard,.ccard,.qgrid>*,.pcard,.rcard{transition:box-shadow .35s ease,border-color .35s ease,translate .35s ease}
+.card:hover,.tier:hover,.country:hover,.stat:hover,.fcard:hover,.bcard:hover,.pcard:hover,.rcard:hover{translate:0 -6px;box-shadow:0 22px 44px rgba(79,16,21,.10);border-color:#E7CFC4!important}
+.mo .rv.in.card:hover,.mo .rv.in.tier:hover,.mo .rv.in.country:hover,.mo .rv.in.stat:hover,.mo .rv.in.fcard:hover,.mo .rv.in.bcard:hover{translate:0 -6px;transition-delay:0s}
+.btn,.li{transition:translate .25s ease,box-shadow .25s ease,background .25s ease}
+.btn:hover,.li:hover{translate:0 -2px;box-shadow:0 10px 22px rgba(79,16,21,.16)}
+.bic{transition:transform .5s cubic-bezier(.3,1.6,.5,1)}
+.card:hover .bic,.tier:hover .bic,.fcard:hover .bic,.qgrid>*:hover .bic{transform:rotate(-8deg) scale(1.08)}
+.tools span{transition:background .25s ease,color .25s ease,translate .25s ease}
+.tools span:hover{background:var(--blush);color:var(--maroon);translate:0 -2px}
+header{transition:box-shadow .3s ease}
+header.scrolled{box-shadow:0 8px 24px rgba(79,16,21,.08)}
+details summary span{transition:transform .3s ease;display:inline-block}
+details[open] summary span{transform:rotate(45deg)}
+@media (prefers-reduced-motion:reduce){.mo .float{animation:none}.card:hover,.tier:hover,.country:hover,.stat:hover,.fcard:hover,.bcard:hover,.btn:hover{translate:none}}
+
+/* ===== motion v2 ===== */
+#prog{position:fixed;left:0;top:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--maroon),#C99A86);z-index:9999;pointer-events:none}
+.mo .rv{translate:0 48px;filter:blur(6px);scale:.97;transition:opacity .9s cubic-bezier(.2,.7,.2,1),translate .9s cubic-bezier(.2,.7,.2,1),filter .9s ease,scale .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.mo .rv.in{filter:none;scale:1}
+/* word by word headings */
+.mo h2.split.rv,.mo h1.split.rv{opacity:1;translate:0 0;filter:none;scale:1}
+h1.split,h2.split{display:block!important}
+.split .w{display:inline-block!important;white-space:nowrap;background:none!important;color:inherit!important;font:inherit!important;letter-spacing:inherit!important;overflow:hidden;vertical-align:top;padding-bottom:.08em;margin-bottom:-.08em}
+.split .w>i{display:inline-block!important;font-style:inherit;translate:0 105%;transition:translate .9s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--i)*70ms + var(--d,0s))}
+.split.in .w>i,.in .split .w>i{translate:0 0}
+/* hero intro */
+.mo .hero .swoosh-hero path{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.2s cubic-bezier(.6,.1,.2,1) .3s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.mo .hero .arch{animation:archIn 1.4s cubic-bezier(.2,.8,.2,1) .2s both}
+@keyframes archIn{from{clip-path:inset(100% 0 0 0 round 300px 300px 0 0);scale:1.06}to{clip-path:inset(0 0 0 0 round 300px 300px 0 0);scale:1}}
+.mo .hero .arch img{animation:zoomOut 2.4s cubic-bezier(.2,.8,.2,1) .2s both}
+@keyframes zoomOut{from{transform:scale(1.18)!important;scale:1.18}to{scale:1}}
+.mo .hero .band{animation:slideBand 1s cubic-bezier(.2,.8,.2,1) 1.2s both}
+@keyframes slideBand{from{opacity:0;translate:60px 0}to{opacity:1;translate:0 0}}
+.mo .hero .pill{animation:pop .6s cubic-bezier(.3,1.6,.5,1) both}
+.mo .hero .pill:nth-child(1){animation-delay:.9s}.mo .hero .pill:nth-child(2){animation-delay:1.05s}.mo .hero .pill:nth-child(3){animation-delay:1.2s}
+@keyframes pop{from{opacity:0;scale:.6}to{opacity:1;scale:1}}
+.hero .photo{transition:translate .6s cubic-bezier(.2,.8,.2,1)}
+.hero .photo .float{transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+/* shimmer on main button */
+.btn:not(.ghost){position:relative;overflow:hidden}
+.btn:not(.ghost):after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);animation:shine 4.5s ease-in-out 2s infinite;pointer-events:none}
+@keyframes shine{0%,70%{left:-60%}100%{left:130%}}
+/* tools marquee */
+.tools.mq{display:block}
+.tools.mq .label{margin:0 0 14px!important}
+.mqv{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mqt{display:flex;gap:10px;width:max-content;animation:mq 38s linear infinite}
+.mqv:hover .mqt{animation-play-state:paused}
+@keyframes mq{to{translate:-50% 0}}
+/* card tilt */
+.tilt{transform-style:preserve-3d;will-change:transform;transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .35s ease,border-color .35s ease,translate .35s ease}
+.tilt.tilting{transition:transform .08s linear,box-shadow .35s ease}
+/* icons bounce in */
+.mo .rv .bic{scale:.4;opacity:0;transition:scale .7s cubic-bezier(.3,1.7,.5,1),opacity .4s ease,transform .5s cubic-bezier(.3,1.6,.5,1);transition-delay:calc(var(--d,0s) + .25s)}
+.mo .rv.in .bic{scale:1;opacity:1}
+/* slogan band drift */
+.slogan{background-size:120% auto!important;animation:drift 18s ease-in-out infinite alternate}
+@keyframes drift{from{background-position:0% 50%}to{background-position:100% 50%}}
+/* step numbers */
+.mo .step.rv b{scale:.5;transition:scale .7s cubic-bezier(.3,1.7,.5,1);transition-delay:calc(var(--d,0s) + .2s)}
+.mo .step.rv.in b{scale:1}
+@media (prefers-reduced-motion:reduce){#prog{display:none}.mqt,.slogan,.btn:after{animation:none!important}}
+
+/* ===== motion calm-down ===== */
+.mo .rv{translate:0 28px;filter:none;scale:1}
+.mo .float{animation:none}
+.btn:not(.ghost):after{display:none}
+.slogan{animation:none}
+.mo .rv .bic,.mo .rv.in .bic{scale:1;opacity:1;transition:transform .5s cubic-bezier(.3,1.6,.5,1)}
+.mo .step.rv b{scale:1}
+.mo .hero .pill{animation:none}
+.mo .hero .arch img{animation:none}
+.card:hover .bic,.tier:hover .bic,.fcard:hover .bic,.qgrid>*:hover .bic{transform:none}
 </style>
 </head>
 <body>
@@ -565,7 +662,7 @@ nav a,.btn,.label,.tag,.badge,.yrs,.pd,.node code,.float .t,.flagrow small,.cloc
 <span class="tag">TECH ENABLED EA SERVICES FOR UK, USA AND CANADIAN FOUNDERS</span>
 <div class="flagrow" aria-label="Countries we serve"><small>SERVING FOUNDERS IN</small><span class="cchip"><svg viewBox="0 0 60 30" aria-hidden="true"><rect width="60" height="30" fill="#012169"/><path d="M0 0L60 30M60 0L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0L60 30M60 0L0 30" stroke="#C8102E" stroke-width="2"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="6"/></svg>United Kingdom</span><span class="cchip"><svg viewBox="0 0 60 30" aria-hidden="true"><rect width="60" height="30" fill="#fff"/><rect y="0.00" width="60" height="2.31" fill="#B22234"/><rect y="4.62" width="60" height="2.31" fill="#B22234"/><rect y="9.23" width="60" height="2.31" fill="#B22234"/><rect y="13.85" width="60" height="2.31" fill="#B22234"/><rect y="18.46" width="60" height="2.31" fill="#B22234"/><rect y="23.08" width="60" height="2.31" fill="#B22234"/><rect y="27.69" width="60" height="2.31" fill="#B22234"/><rect width="26" height="16.15" fill="#3C3B6E"/></svg>United States</span><span class="cchip"><svg viewBox="0 0 60 30" aria-hidden="true"><rect width="60" height="30" fill="#fff"/><rect width="15" height="30" fill="#D52B1E"/><rect x="45" width="15" height="30" fill="#D52B1E"/><path d="M30 5l2 4 3-1-1 5 4-3 1 2 3-1-2 5 2 1-6 2 1 3-5-1v5h-2v-5l-5 1 1-3-6-2 2-1-2-5 3 1 1-2 4 3-1-5 3 1z" fill="#D52B1E"/></svg>Canada</span></div>
 <h1>Get your<br><span>time back.</span></h1>
-<p class="sub" style="margin:0;max-width:520px">World class Executive Assistants from South Africa for founders in the UK, USA and Canada. We don't just support your business, we take your vision as our own.</p>
+<p class="sub" style="margin:0;max-width:520px">World class offshore Executive Assistants from South Africa for founders in the UK, USA and Canada. We don't just support your business, we take your vision as our own.</p>
 <div class="checks">
 <span class="pill"><i><svg viewBox="0 0 24 24"><path d="M5 12l5 5L19 7"/></svg></i>Save time.</span>
 <span class="pill" style="margin-left:28px"><i><svg viewBox="0 0 24 24"><path d="M5 12l5 5L19 7"/></svg></i>Access top talent.</span>
@@ -1078,7 +1175,7 @@ nav a,.btn,.label,.tag,.badge,.yrs,.pd,.node code,.float .t,.flagrow small,.cloc
 function show(){var h=location.hash.replace('#','');var ok=pages.some(function(p){return p.dataset.page===h});if(!ok)h='home';
 pages.forEach(function(p){p.hidden=p.dataset.page!==h});
 document.querySelectorAll('nav a').forEach(function(a){if(a.getAttribute('href')==='#'+h)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
-var cur=pages.filter(function(p){return p.dataset.page===h})[0];var bk=document.getElementById('book');if(bk)bk.hidden=(h==='apply');document.title=(h==='home'?'WER2WORK Virtually':cur.dataset.title+' | WER2WORK Virtually');window.scrollTo(0,0)}
+var cur=pages.filter(function(p){return p.dataset.page===h})[0];var bk=document.getElementById('book');if(bk)bk.hidden=(h==='apply');document.title=(h==='home'?'WER2WORK Virtually | Offshore Executive Assistants for Founders':cur.dataset.title+' | WER2WORK Virtually');window.scrollTo(0,0)}
 window.addEventListener('hashchange',show);show()})();
 </script>
 <script>
@@ -1089,6 +1186,54 @@ var r=document.getElementById('role').value,l=document.getElementById('loc').val
 var body='Name: '+n+'\nEmail: '+em+'\nLooking for: '+r+'\nBusiness based in: '+l+'\n\nI would like to book a discovery call.';
 window.location.href='mailto:admin@wer2work.com?subject='+encodeURIComponent('Discovery call request from '+n)+'&body='+encodeURIComponent(body);
 m.hidden=false;m.style.color='#2E6B3A';m.textContent='Your email app should open with your details filled in. Just press send. If it doesn\'t open, email us at admin@wer2work.com.'});})();
+</script>
+<script>
+(function(){
+if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var root=document.documentElement;root.classList.add('mo');
+var sel=['.hero .tag','.hero h1','.hero p','.hero .btns','.hero .btn','.hero .flagrow','.hero .heroimg','.hero .arch','.phero .label','.phero h1','.phero .sub',
+'section .head','section h2','section .lead','.card','.stat','.tier','.country','.step','.fcard','.bcard','.ccard','.pcard','.rcard','.qgrid>*','details','.founder','.save','.cmpwrap','.plan90','.tools span','.duo>*','.split>.col','.slogan h2','.cta h2','.cta .btn'];
+var seen=[];
+document.querySelectorAll(sel.join(',')).forEach(function(el){
+ if(el.closest('header,footer'))return;
+ for(var a=el.parentElement;a;a=a.parentElement){if(a.classList&&a.classList.contains('rv'))return}
+ el.classList.add('rv');seen.push(el)});
+// stagger siblings
+seen.forEach(function(el){var p=el.parentElement,i=0,c=p.children;for(var k=0;k<c.length;k++){if(c[k]===el)break;if(c[k].classList.contains('rv'))i++}
+ el.style.setProperty('--d',Math.min(i,6)*0.09+'s')});
+var hls=[].slice.call(document.querySelectorAll('.hero h1 span,.plan90 .goal b,.slog mark'));
+hls.forEach(function(h){h.style.setProperty('--hd',h.closest('.hero')?'.7s':'.3s')});
+function countUp(el){var b=el.querySelector('b');if(!b||b.dataset.done)return;var m=b.textContent.match(/^(\d+)(.*)$/);b.dataset.done=1;if(!m||+m[1]<10)return;
+ var n=+m[1],rest=m[2],t0=null;function f(t){if(!t0)t0=t;var k=Math.min((t-t0)/1400,1);b.textContent=Math.round(n*(1-Math.pow(1-k,3)))+rest;if(k<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
+function reveal(el){el.classList.add('in');if(el.classList.contains('stat'))countUp(el)}
+if(!('IntersectionObserver' in window)){seen.forEach(reveal);hls.forEach(function(h){h.classList.add('hl-on')});return}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){reveal(e.target);io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+seen.forEach(function(el){io.observe(el)});
+var ih=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('hl-on');ih.unobserve(e.target)}})},{threshold:.6});
+hls.forEach(function(h){ih.observe(h)});
+function sweep(){var vh=innerHeight;seen.forEach(function(el){if(el.classList.contains('in'))return;var r=el.getBoundingClientRect();if(r.height&&r.top<vh&&r.bottom>0)reveal(el)})}
+addEventListener('hashchange',function(){setTimeout(sweep,60)});
+setTimeout(function(){seen.forEach(function(el){if(!el.classList.contains('in')&&!el.getBoundingClientRect().height)return;})},0);
+setTimeout(sweep,120);
+var hd=document.querySelector('header');addEventListener('scroll',function(){if(hd)hd.classList.toggle('scrolled',scrollY>8)},{passive:true});
+})();
+</script>
+<script>
+(function(){
+if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+// marquee
+document.querySelectorAll('.tools').forEach(function(t){var sp=[].slice.call(t.querySelectorAll(':scope>span'));if(sp.length<4)return;
+ var v=document.createElement('div');v.className='mqv';var tr=document.createElement('div');tr.className='mqt';
+ sp.forEach(function(x){x.classList.remove('rv','in');x.style.removeProperty('--d');tr.appendChild(x)});sp.forEach(function(x){var c=x.cloneNode(true);c.setAttribute('aria-hidden','true');tr.appendChild(c)});
+ v.appendChild(tr);t.appendChild(v);t.classList.add('mq');t.classList.remove('rv')});
+// swoosh draw
+document.querySelectorAll('.swoosh-hero path').forEach(function(p){p.setAttribute('pathLength','1')});
+// split headings word by word
+document.querySelectorAll('main section h2, .phero h1').forEach(function(h){
+ if(h.children.length||h.closest('.hero'))return;var words=h.textContent.trim().split(/\s+/);
+ h.innerHTML=words.map(function(w,i){return '<span class="w"><i style="--i:'+i+'">'+w.replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</i></span>'}).join(' ');
+ h.classList.add('split')});
+})();
 </script>
 </body>
 </html>
