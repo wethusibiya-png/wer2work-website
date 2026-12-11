@@ -148,5 +148,15 @@ document.querySelectorAll('main section h2, .phero h1').forEach(function(h){
  h.classList.add('split')});
 })();
 </script>
+<script>
+(function(){
+var t=document.createElement('div');t.id='mailtoast';t.setAttribute('role','status');document.body.appendChild(t);
+document.addEventListener('click',function(e){var a=e.target.closest('a[href^="mailto:"]');if(!a)return;
+ var addr=a.getAttribute('href').slice(7).split('?')[0];
+ try{navigator.clipboard&&navigator.clipboard.writeText(addr)}catch(x){}
+ t.textContent='Email address copied: '+addr+'. If your email app did not open, paste it into your email.';
+ t.classList.add('on');clearTimeout(t._h);t._h=setTimeout(function(){t.classList.remove('on')},6000)});
+})();
+</script>
 </body>
 </html>

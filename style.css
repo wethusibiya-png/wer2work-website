@@ -26,3 +26,18 @@ a.icard,a.icard *{text-decoration:none!important;color:inherit}
 .article a{color:var(--maroon);text-decoration:underline;text-underline-offset:3px}
 .article .artfoot a{text-decoration:none}
 .article p.pull{font-family:'Playfair Display',Georgia,serif;font-size:26px;line-height:1.3;color:var(--maroon);margin:36px 0 12px}
+#mailtoast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);max-width:min(92vw,520px);background:#4F1015;color:#fff;font-size:14px;line-height:1.5;padding:12px 18px;border-radius:12px;box-shadow:0 12px 30px rgba(79,16,21,.25);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:9999;text-align:center}
+#mailtoast.on{opacity:1;transform:translate(-50%,0)}
+@media (max-width:640px){
+nav{flex-wrap:wrap!important;overflow:visible!important;gap:8px 16px!important;padding-bottom:4px}
+.cta{grid-template-columns:minmax(0,1fr)!important}
+.cta>div{min-width:0;max-width:100%}
+.cta h2{font-size:30px!important;line-height:1.15!important}
+.cta p{overflow-wrap:break-word}
+}
+@media (max-width:640px){
+.founder{grid-template-columns:minmax(0,1fr)!important;gap:28px!important}
+.founder>*{min-width:0;max-width:100%}
+.founder .fphoto{width:100%!important;height:auto!important;aspect-ratio:4/5;max-width:340px;margin:0 auto}
+.founder h2{font-size:30px!important;line-height:1.15!important}
+}
